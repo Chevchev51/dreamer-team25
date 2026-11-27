@@ -1,0 +1,17 @@
+# secrets: never commit AWS keys
+*.pem
+*.key
+
+# large training outputs (keep only logs/ and figures/ in git)
+runs/
+results/*/checkpoints/
+results/*/episodes/
+*.pt
+*.npz
+
+# misc
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
