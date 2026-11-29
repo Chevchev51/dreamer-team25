@@ -1,0 +1,54 @@
+{
+  "cfg": {
+    "domain": "cartpole",
+    "task": "swingup",
+    "eval_tasks": [
+      [
+        "cartpole",
+        "swingup"
+      ],
+      [
+        "walker",
+        "walk"
+      ],
+      [
+        "cheetah",
+        "run"
+      ]
+    ],
+    "image_size": 64,
+    "action_repeat": 2,
+    "random_return_episodes": 5,
+    "train_episodes": 20,
+    "batch_size": 50,
+    "seq_len": 50,
+    "deter": 200,
+    "stoch": 30,
+    "hidden": 200,
+    "embed": 1024,
+    "cnn_depth": 32,
+    "free_nats": 3.0,
+    "kl_scale": 1.0,
+    "lr": 0.0006,
+    "eps": 0.0001,
+    "grad_clip": 100.0,
+    "train_steps": 6744,
+    "time_budget_min": 100000,
+    "log_every": 50,
+    "ckpt_every": 500,
+    "seed": 1
+  },
+  "ac": {
+    "horizon": 15,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "actor_lr": 8e-05,
+    "value_lr": 8e-05,
+    "updates_per_episode": 100,
+    "expl_noise": 0.3,
+    "eval_every": 5,
+    "time_budget_min": 100000,
+    "max_episodes": 1000
+  },
+  "aug": false
+}

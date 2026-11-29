@@ -74,10 +74,28 @@ Target budget: 1M environment steps (1,000 episodes) per run where time allows; 
 
 ## Results so far
 
-| Run | Env steps | Final eval (seeds 1000–1009) |
-|---|---|---|
-| base_s0 | 320k | 435.4 ± 24.9 |
-| base_s1 | 320k | 544.5 ± 32.0 |
+Final score = mean ± std of the return over 10 evaluation episodes (seeds 1000–1009, no exploration noise). Max possible is 1000.
 
-References: random policy ≈ 60 · DreamerV1 paper ≈ 800 at 1M steps (read off curve), 834 at 5M ·
-juliusfrost/dreamer-pytorch 634 at 1M · upstream run by Daniel 181.7 ± 27.6 at 100k.
+**At 1M environment steps (1,000 agent episodes):**
+
+| Run | Seed | Horizon | Final eval |
+|---|---|---|---|
+| base_s0 | 0 | 15 | **857.7 ± 1.8** |
+| base_s1 | 1 | 15 | **796.0 ± 2.3** |
+
+For comparison at 1M steps: DreamerV1 paper ≈ 800 (read off its learning curve; 834 at 5M),
+juliusfrost/dreamer-pytorch 634 (1 seed).
+
+**At ~320k environment steps (300 agent episodes):**
+
+| Run | Seed | Horizon | Final eval |
+|---|---|---|---|
+| base_s0 | 0 | 15 | 435.4 ± 24.9 |
+| base_s1 | 1 | 15 | 544.5 ± 32.0 |
+| base_s2 | 2 | 15 | 382.7 ± 22.5 |
+| h5_s0 | 0 | 5 | 408.6 ± 39.3 |
+
+Baseline across 3 seeds at 320k: 454 mean, 83 standard deviation across seeds.
+Random policy ≈ 60 · upstream run by Daniel (juliusfrost code) 181.7 ± 27.6 at 100k.
+
+Still running (to 1M): base_s2, h5_s0, h30_s0, noise06_s0.
