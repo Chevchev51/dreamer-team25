@@ -72,30 +72,27 @@ All on cartpole-swingup. Final score = mean ± std of the return on evaluation s
 
 Target budget: 1M environment steps (1,000 episodes) per run where time allows; every run passes 300k steps first.
 
-## Results so far
+## Results
 
 Final score = mean ± std of the return over 10 evaluation episodes (seeds 1000–1009, no exploration noise). Max possible is 1000.
+Full table, curves and logs: [results/](results/README.md).
 
 **At 1M environment steps (1,000 agent episodes):**
 
 | Run | Seed | Horizon | Final eval |
 |---|---|---|---|
-| base_s0 | 0 | 15 | **857.7 ± 1.8** |
-| base_s1 | 1 | 15 | **796.0 ± 2.3** |
+| base_s0 | 0 | 15 | 857.7 ± 1.8 |
+| base_s1 | 1 | 15 | 796.0 ± 2.3 |
+| base_s2 | 2 | 15 | 853.4 ± 27.8 |
+| **Baseline, 3 seeds** | | 15 | **835.7 (sd 34.4 across seeds)** |
+| h5_s0 | 0 | 5 | 691.7 ± 56.1 |
+| h30_s0 | 0 | 30 | 863.8 ± 1.7 |
+| h30_s0_b | 0 | 30 | 860.4 ± 26.5 |
 
-For comparison at 1M steps: DreamerV1 paper ≈ 800 (read off its learning curve; 834 at 5M),
-juliusfrost/dreamer-pytorch 634 (1 seed).
+- The baseline reproduces DreamerV1 at 1M steps (paper ≈ 800, read off its curve; 834 at 5M); juliusfrost/dreamer-pytorch reaches 634 at 1M.
+- H=5 ends well below the baseline; H=30 is as good as H=15 (two runs, same seed).
 
-**At ~320k environment steps (300 agent episodes):**
+**Exploration noise (300 agent episodes, ~320k steps):** noise 0.6 scores 413.4 ± 7.2 against 435.4 ± 24.9 for the same seed with noise 0.3,
+and its evaluation return reaches 300 at episode 205 instead of 90. More exploration did not shorten the early plateau.
 
-| Run | Seed | Horizon | Final eval |
-|---|---|---|---|
-| base_s0 | 0 | 15 | 435.4 ± 24.9 |
-| base_s1 | 1 | 15 | 544.5 ± 32.0 |
-| base_s2 | 2 | 15 | 382.7 ± 22.5 |
-| h5_s0 | 0 | 5 | 408.6 ± 39.3 |
-
-Baseline across 3 seeds at 320k: 454 mean, 83 standard deviation across seeds.
-Random policy ≈ 60 · upstream run by Daniel (juliusfrost code) 181.7 ± 27.6 at 100k.
-
-Still running (to 1M): base_s2, h5_s0, h30_s0, noise06_s0.
+**At ~320k environment steps (300 agent episodes):** base_s0 435.4 ± 24.9 · base_s1 544.5 ± 32.0 · base_s2 382.7 ± 22.5 · h5_s0 408.6 ± 39.3.
