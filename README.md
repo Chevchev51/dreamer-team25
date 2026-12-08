@@ -95,4 +95,6 @@ Full table, curves and logs: [results/](results/README.md).
 **Exploration noise (300 agent episodes, ~320k steps):** noise 0.6 scores 413.4 ± 7.2 against 435.4 ± 24.9 for the same seed with noise 0.3,
 and its evaluation return reaches 300 at episode 205 instead of 90. More exploration did not shorten the early plateau.
 
+**Walker-walk (1M steps):** H=30 seed 0 reaches **964.4 ± 17.3**. H=5 **diverged in both seeds** (imagined return explodes within 2–3 episodes, real return ~25). Details: [results/](results/README.md).
+
 **At ~320k environment steps (300 agent episodes):** base_s0 435.4 ± 24.9 · base_s1 544.5 ± 32.0 · base_s2 382.7 ± 22.5 · h5_s0 408.6 ± 39.3.

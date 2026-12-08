@@ -1,0 +1,1320 @@
+=== 2026-12-07 18:27:40 UTC  setup for walker_h5_s1
+Shutdown scheduled for Tue 2026-12-08 06:27:40 UTC, use 'shutdown -c' to cancel.
+Python 3.13.18
+  error: subprocess-exited-with-error
+  
+  × Building wheel for labmaze (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [120 lines of output]
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/text_grid_test.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/text_grid.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/random_maze_test.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/random_maze.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/fixed_maze_test.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/fixed_maze.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/defaults.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/base.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      copying labmaze/__init__.py -> build/lib.linux-x86_64-cpython-313/labmaze
+      creating build/lib.linux-x86_64-cpython-313/labmaze/cc
+      copying labmaze/cc/__init__.py -> build/lib.linux-x86_64-cpython-313/labmaze/cc
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets
+      copying labmaze/assets/assets_test.py -> build/lib.linux-x86_64-cpython-313/labmaze/assets
+      copying labmaze/assets/__init__.py -> build/lib.linux-x86_64-cpython-313/labmaze/assets
+      creating build/lib.linux-x86_64-cpython-313/labmaze/cc/python
+      copying labmaze/cc/python/__init__.py -> build/lib.linux-x86_64-cpython-313/labmaze/cc/python
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_03/wall_light_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_03/wall_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_01/floor_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_05/wall_yellow_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/sky_03/up.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_04/floor_cyan_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_02/floor_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_05/floor_orange_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_03/wall_gray_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_03/wall_orange_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_05/wall_yellow_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_03/wall_cyan_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_04/wall_green_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_03/floor_green_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_02/floor_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_03/wall_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_02/floor_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_01/wall_green_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_01/wall_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_05/floor_light1_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_01/4tile_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_04/wall_cerise_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_05/wall_red_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_02/floor_green_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_01/floor_orange_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_04/wall_purple_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/sky_01/lf.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_04/floor_orange_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_05/floor_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_01/floor_red_team_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_02/wall_lgreen_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/sky_01/rt.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_01/wall_red_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_04/floor_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_03/floor_purple_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_05/floor_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_04/wall_red_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/sky_03/lf.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/style_02/wall_yellow_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      creating build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/sky_02/bk.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/sky_03/bk.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/sky_03/ft.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/style_02/wall_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/sky_01/dn.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_04/floor_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_03/floor_orange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_01/wall_light_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_01/floor_light_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_02/wall_dblue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_02/wall_yellow_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_03/floor_red_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/sky_03/dn.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/style_01/ceiling_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_03/wall_gray_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_03/floor_light1_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_01/floor_blue_team_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/sky_01/ft.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_02/wall_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_01/wall_yellow_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/sky_03/rt.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_03
+      copying labmaze/assets/style_03/wall_purple_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/sky_02/ft.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/style_05/floor_light2_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_04/floor_dorange_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_03/floor_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_01/wall_cerise_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_02/floor_green_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/sky_01/bk.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_04/wall_red_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/sky_02/dn.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/style_01/floor_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_03/floor_light2_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_01/wall_red_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_01/wall_purple_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/sky_01/up.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_01
+      copying labmaze/assets/style_04/wall_green_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/style_03/floor_green_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_01/floor_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_05/wall_red_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/style_02/floor_light_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/sky_02/lf.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/style_05/floor_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_05
+      copying labmaze/assets/sky_02/rt.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      copying labmaze/assets/style_02/wall_purple_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_02
+      copying labmaze/assets/style_01/wall_green_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_01
+      copying labmaze/assets/style_03/floor_blue_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_03/floor_light3_m.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_03
+      copying labmaze/assets/style_04/floor_blue_bright_d.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/style_04
+      copying labmaze/assets/sky_02/up.png -> build/lib.linux-x86_64-cpython-313/labmaze/assets/sky_02
+      running build_ext
+      bazel build //labmaze/cc/python:_defaults --symlink_prefix=build/temp.linux-x86_64-cpython-313/bazel- --compilation_mode=opt
+      error: command 'bazel' failed: No such file or directory
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for labmaze
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> labmaze
+=== falling back to dm_control --no-deps
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+torch 2.8.0+cu128 | GPU: True
+=== 2026-12-07 18:27:45 UTC  START walker_h5_s1
+/opt/pytorch/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Device: cuda | Project folder: /home/ubuntu/runs/walker_h5_s1
+image: (64, 64, 3) uint8 | action_dim: 6
+cartpole-swingup: 36.5 ± 13.2
+walker-walk: 38.7 ± 4.9
+WARNING:absl:compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+cheetah-run: 7.5 ± 2.2
+
+| Task | Random return (mean ± std, 5 eps) |
+|---|---|
+| cartpole-swingup | 36.5 ± 13.2 |
+| walker-walk | 38.7 ± 4.9 |
+| cheetah-run | 7.5 ± 2.2 |
+episode 1/20 saved (1s)
+episode 2/20 saved (2s)
+episode 3/20 saved (3s)
+episode 4/20 saved (5s)
+episode 5/20 saved (6s)
+episode 6/20 saved (7s)
+episode 7/20 saved (8s)
+episode 8/20 saved (9s)
+episode 9/20 saved (10s)
+episode 10/20 saved (11s)
+episode 11/20 saved (12s)
+episode 12/20 saved (13s)
+episode 13/20 saved (14s)
+episode 14/20 saved (16s)
+episode 15/20 saved (17s)
+episode 16/20 saved (18s)
+episode 17/20 saved (19s)
+episode 18/20 saved (20s)
+episode 19/20 saved (21s)
+episode 20/20 saved (22s)
+Episodes on Drive: 20
+Buffer: 20 episodes, 10020 steps
+images: (50, 50, 3, 64, 64) | actions: (50, 50, 6) | rewards: (50, 50)
+World model parameters: 5.30M
+Forward pass OK: {'total': 532.15, 'image': 529.14, 'reward': 0.01, 'kl': 0.2}
+step     50 | total     88.73 | image     85.72 | reward 0.0060 | kl 0.35 | 0.2 min
+step    100 | total     70.32 | image     67.32 | reward 0.0023 | kl 2.01 | 0.3 min
+step    150 | total     58.07 | image     55.06 | reward 0.0039 | kl 2.81 | 0.5 min
+step    200 | total     50.16 | image     47.11 | reward 0.0030 | kl 3.04 | 0.6 min
+step    250 | total     42.16 | image     38.13 | reward 0.0019 | kl 4.02 | 0.8 min
+step    300 | total     38.53 | image     34.09 | reward 0.0018 | kl 4.44 | 0.9 min
+step    350 | total     35.51 | image     30.67 | reward 0.0020 | kl 4.83 | 1.1 min
+step    400 | total     35.34 | image     30.45 | reward 0.0018 | kl 4.89 | 1.2 min
+step    450 | total     31.10 | image     26.23 | reward 0.0018 | kl 4.87 | 1.4 min
+step    500 | total     29.99 | image     25.06 | reward 0.0026 | kl 4.92 | 1.5 min
+step    550 | total     29.57 | image     24.59 | reward 0.0022 | kl 4.97 | 1.7 min
+step    600 | total     28.49 | image     23.56 | reward 0.0009 | kl 4.93 | 1.8 min
+step    650 | total     27.02 | image     22.07 | reward 0.0017 | kl 4.96 | 2.0 min
+step    700 | total     25.84 | image     20.93 | reward 0.0013 | kl 4.91 | 2.1 min
+step    750 | total     25.73 | image     20.87 | reward 0.0014 | kl 4.86 | 2.3 min
+step    800 | total     24.74 | image     19.84 | reward 0.0018 | kl 4.90 | 2.4 min
+step    850 | total     24.90 | image     19.91 | reward 0.0020 | kl 4.99 | 2.6 min
+step    900 | total     24.09 | image     19.18 | reward 0.0024 | kl 4.90 | 2.7 min
+step    950 | total     22.87 | image     18.21 | reward 0.0019 | kl 4.65 | 2.9 min
+step   1000 | total     22.85 | image     18.13 | reward 0.0014 | kl 4.72 | 3.1 min
+step   1050 | total     21.87 | image     17.21 | reward 0.0014 | kl 4.66 | 3.2 min
+step   1100 | total     21.79 | image     17.23 | reward 0.0012 | kl 4.57 | 3.4 min
+step   1150 | total     21.34 | image     16.83 | reward 0.0010 | kl 4.50 | 3.5 min
+step   1200 | total     21.18 | image     16.74 | reward 0.0023 | kl 4.43 | 3.7 min
+step   1250 | total     21.49 | image     16.89 | reward 0.0024 | kl 4.59 | 3.8 min
+step   1300 | total     20.65 | image     16.26 | reward 0.0009 | kl 4.39 | 4.0 min
+step   1350 | total     19.83 | image     15.54 | reward 0.0020 | kl 4.29 | 4.1 min
+step   1400 | total     21.07 | image     16.66 | reward 0.0012 | kl 4.41 | 4.3 min
+step   1450 | total     19.88 | image     15.68 | reward 0.0016 | kl 4.20 | 4.4 min
+step   1500 | total     19.39 | image     15.23 | reward 0.0017 | kl 4.15 | 4.6 min
+step   1550 | total     19.24 | image     15.01 | reward 0.0011 | kl 4.23 | 4.7 min
+step   1600 | total     18.66 | image     14.64 | reward 0.0016 | kl 4.02 | 4.9 min
+step   1650 | total     18.95 | image     14.81 | reward 0.0017 | kl 4.14 | 5.0 min
+step   1700 | total     18.99 | image     14.90 | reward 0.0015 | kl 4.09 | 5.2 min
+step   1750 | total     18.61 | image     14.69 | reward 0.0019 | kl 3.92 | 5.3 min
+step   1800 | total     17.76 | image     13.97 | reward 0.0013 | kl 3.79 | 5.5 min
+step   1850 | total     17.93 | image     14.03 | reward 0.0010 | kl 3.90 | 5.7 min
+step   1900 | total     17.76 | image     13.89 | reward 0.0013 | kl 3.87 | 5.8 min
+step   1950 | total     17.42 | image     13.62 | reward 0.0012 | kl 3.79 | 6.0 min
+step   2000 | total     17.08 | image     13.37 | reward 0.0012 | kl 3.71 | 6.1 min
+step   2050 | total     17.55 | image     13.89 | reward 0.0009 | kl 3.65 | 6.3 min
+step   2100 | total     17.17 | image     13.59 | reward 0.0014 | kl 3.58 | 6.4 min
+step   2150 | total     16.97 | image     13.36 | reward 0.0016 | kl 3.61 | 6.6 min
+step   2200 | total     16.14 | image     12.70 | reward 0.0010 | kl 3.44 | 6.7 min
+step   2250 | total     15.93 | image     12.50 | reward 0.0007 | kl 3.43 | 6.9 min
+step   2300 | total     16.33 | image     12.87 | reward 0.0010 | kl 3.46 | 7.0 min
+step   2350 | total     15.91 | image     12.66 | reward 0.0011 | kl 3.25 | 7.2 min
+step   2400 | total     16.27 | image     12.96 | reward 0.0010 | kl 3.31 | 7.4 min
+step   2450 | total     15.48 | image     12.26 | reward 0.0010 | kl 3.22 | 7.5 min
+step   2500 | total     15.57 | image     12.32 | reward 0.0007 | kl 3.26 | 7.7 min
+step   2550 | total     15.24 | image     12.12 | reward 0.0007 | kl 3.12 | 7.8 min
+step   2600 | total     14.62 | image     11.61 | reward 0.0007 | kl 3.02 | 8.0 min
+step   2650 | total     15.06 | image     11.99 | reward 0.0011 | kl 3.07 | 8.1 min
+step   2700 | total     14.61 | image     11.59 | reward 0.0007 | kl 3.02 | 8.3 min
+step   2750 | total     15.07 | image     11.94 | reward 0.0009 | kl 3.13 | 8.4 min
+step   2800 | total     14.88 | image     11.74 | reward 0.0010 | kl 3.14 | 8.6 min
+step   2850 | total     14.70 | image     11.64 | reward 0.0009 | kl 3.06 | 8.7 min
+step   2900 | total     14.49 | image     11.38 | reward 0.0008 | kl 3.11 | 8.9 min
+step   2950 | total     14.41 | image     11.37 | reward 0.0009 | kl 3.04 | 9.0 min
+step   3000 | total     14.21 | image     11.19 | reward 0.0010 | kl 3.02 | 9.2 min
+step   3050 | total     14.04 | image     10.95 | reward 0.0009 | kl 3.10 | 9.4 min
+step   3100 | total     13.98 | image     10.97 | reward 0.0007 | kl 2.87 | 9.5 min
+step   3150 | total     13.70 | image     10.60 | reward 0.0007 | kl 3.11 | 9.7 min
+step   3200 | total     13.93 | image     10.74 | reward 0.0012 | kl 3.19 | 9.8 min
+step   3250 | total     14.10 | image     10.98 | reward 0.0008 | kl 3.11 | 10.0 min
+step   3300 | total     13.55 | image     10.44 | reward 0.0007 | kl 3.11 | 10.1 min
+step   3350 | total     13.96 | image     10.85 | reward 0.0009 | kl 3.10 | 10.3 min
+step   3400 | total     13.76 | image     10.67 | reward 0.0007 | kl 3.09 | 10.4 min
+step   3450 | total     13.26 | image     10.26 | reward 0.0008 | kl 2.94 | 10.6 min
+step   3500 | total     13.34 | image     10.28 | reward 0.0006 | kl 3.06 | 10.7 min
+step   3550 | total     13.15 | image     10.15 | reward 0.0007 | kl 2.94 | 10.9 min
+step   3600 | total     13.38 | image     10.38 | reward 0.0008 | kl 3.00 | 11.0 min
+step   3650 | total     13.26 | image     10.23 | reward 0.0005 | kl 3.02 | 11.2 min
+step   3700 | total     13.41 | image     10.07 | reward 0.0006 | kl 3.34 | 11.3 min
+step   3750 | total     14.15 | image     11.02 | reward 0.0012 | kl 3.13 | 11.5 min
+step   3800 | total     13.15 | image     10.10 | reward 0.0009 | kl 3.05 | 11.7 min
+step   3850 | total     13.09 | image      9.91 | reward 0.0008 | kl 3.18 | 11.8 min
+step   3900 | total     13.19 | image     10.19 | reward 0.0006 | kl 2.96 | 12.0 min
+step   3950 | total     13.03 | image     10.03 | reward 0.0007 | kl 2.94 | 12.1 min
+step   4000 | total     12.88 | image      9.54 | reward 0.0006 | kl 3.35 | 12.3 min
+step   4050 | total     13.05 | image     10.04 | reward 0.0006 | kl 3.01 | 12.4 min
+step   4100 | total     13.24 | image     10.03 | reward 0.0007 | kl 3.21 | 12.6 min
+step   4150 | total     12.72 | image      9.59 | reward 0.0010 | kl 3.12 | 12.7 min
+step   4200 | total     12.75 | image      9.52 | reward 0.0005 | kl 3.24 | 12.9 min
+step   4250 | total     12.77 | image      9.59 | reward 0.0005 | kl 3.18 | 13.0 min
+step   4300 | total     12.63 | image      9.63 | reward 0.0008 | kl 2.95 | 13.2 min
+step   4350 | total     12.71 | image      9.60 | reward 0.0009 | kl 3.11 | 13.4 min
+step   4400 | total     12.64 | image      9.57 | reward 0.0006 | kl 3.07 | 13.5 min
+step   4450 | total     12.56 | image      9.56 | reward 0.0008 | kl 2.91 | 13.7 min
+step   4500 | total     12.26 | image      9.21 | reward 0.0006 | kl 3.06 | 13.8 min
+step   4550 | total     12.51 | image      9.43 | reward 0.0008 | kl 3.08 | 14.0 min
+step   4600 | total     12.51 | image      9.51 | reward 0.0007 | kl 2.94 | 14.1 min
+step   4650 | total     12.23 | image      9.13 | reward 0.0009 | kl 3.10 | 14.3 min
+step   4700 | total     12.64 | image      9.64 | reward 0.0005 | kl 2.95 | 14.4 min
+step   4750 | total     11.78 | image      8.78 | reward 0.0008 | kl 2.88 | 14.6 min
+step   4800 | total     11.89 | image      8.89 | reward 0.0005 | kl 2.81 | 14.7 min
+step   4850 | total     12.17 | image      9.08 | reward 0.0006 | kl 3.08 | 14.9 min
+step   4900 | total     12.15 | image      9.15 | reward 0.0005 | kl 2.91 | 15.0 min
+step   4950 | total     11.81 | image      8.81 | reward 0.0004 | kl 2.97 | 15.2 min
+step   5000 | total     11.80 | image      8.80 | reward 0.0008 | kl 2.94 | 15.4 min
+step   5050 | total     11.70 | image      8.70 | reward 0.0005 | kl 2.86 | 15.5 min
+step   5100 | total     11.78 | image      8.78 | reward 0.0005 | kl 2.96 | 15.7 min
+step   5150 | total     11.53 | image      8.49 | reward 0.0004 | kl 3.03 | 15.8 min
+step   5200 | total     12.01 | image      8.92 | reward 0.0005 | kl 3.09 | 16.0 min
+step   5250 | total     11.84 | image      8.64 | reward 0.0005 | kl 3.20 | 16.1 min
+step   5300 | total     11.82 | image      8.77 | reward 0.0005 | kl 3.05 | 16.3 min
+step   5350 | total     11.31 | image      8.31 | reward 0.0004 | kl 2.91 | 16.4 min
+step   5400 | total     12.01 | image      8.77 | reward 0.0007 | kl 3.25 | 16.6 min
+step   5450 | total     11.51 | image      8.51 | reward 0.0006 | kl 2.92 | 16.7 min
+step   5500 | total     11.49 | image      8.44 | reward 0.0005 | kl 3.05 | 16.9 min
+step   5550 | total     11.92 | image      8.88 | reward 0.0006 | kl 3.03 | 17.1 min
+step   5600 | total     11.43 | image      8.43 | reward 0.0005 | kl 2.95 | 17.2 min
+step   5650 | total     11.62 | image      8.62 | reward 0.0004 | kl 2.96 | 17.4 min
+step   5700 | total     11.38 | image      8.38 | reward 0.0005 | kl 2.84 | 17.5 min
+step   5750 | total     11.81 | image      8.71 | reward 0.0008 | kl 3.10 | 17.7 min
+step   5800 | total     11.44 | image      8.44 | reward 0.0005 | kl 2.95 | 17.8 min
+step   5850 | total     11.46 | image      8.46 | reward 0.0004 | kl 2.97 | 18.0 min
+step   5900 | total     11.43 | image      8.35 | reward 0.0006 | kl 3.08 | 18.1 min
+step   5950 | total     11.33 | image      8.32 | reward 0.0005 | kl 3.00 | 18.3 min
+step   6000 | total     11.21 | image      8.15 | reward 0.0006 | kl 3.05 | 18.4 min
+step   6050 | total     11.61 | image      8.58 | reward 0.0004 | kl 3.03 | 18.6 min
+step   6100 | total     11.45 | image      8.39 | reward 0.0006 | kl 3.06 | 18.8 min
+step   6150 | total     11.53 | image      8.33 | reward 0.0004 | kl 3.20 | 18.9 min
+step   6200 | total     11.26 | image      8.26 | reward 0.0004 | kl 2.84 | 19.1 min
+step   6250 | total     11.19 | image      8.19 | reward 0.0006 | kl 2.93 | 19.2 min
+step   6300 | total     10.89 | image      7.89 | reward 0.0004 | kl 2.85 | 19.4 min
+step   6350 | total     11.45 | image      8.27 | reward 0.0006 | kl 3.18 | 19.5 min
+step   6400 | total     11.45 | image      8.41 | reward 0.0005 | kl 3.04 | 19.7 min
+step   6450 | total     10.96 | image      7.84 | reward 0.0007 | kl 3.12 | 19.8 min
+step   6500 | total     10.77 | image      7.77 | reward 0.0003 | kl 2.89 | 20.0 min
+step   6550 | total     11.10 | image      8.10 | reward 0.0006 | kl 2.96 | 20.1 min
+step   6600 | total     11.11 | image      8.11 | reward 0.0005 | kl 2.93 | 20.3 min
+step   6650 | total     11.36 | image      8.36 | reward 0.0004 | kl 2.98 | 20.5 min
+step   6700 | total     11.10 | image      8.10 | reward 0.0004 | kl 2.94 | 20.6 min
+Done. Step 6744
+Figures saved to /home/ubuntu/runs/walker_h5_s1/figures
+RUN CONFIG: seed=1 horizon=5 expl_noise=0.3 aug=False episodes=1000 -> /home/ubuntu/runs/walker_h5_s1
+Loaded pretrained world model (step 6744)
+ep   1 | env steps   21042 | train return   27.0 | imag return   8.37 | image 8.20 | 0 min
+ep   2 | env steps   22044 | train return   10.7 | imag return  98.31 | image 7.34 | 1 min
+ep   3 | env steps   23046 | train return   28.8 | imag return 554.00 | image 6.86 | 1 min
+ep   4 | env steps   24048 | train return   59.7 | imag return 1770.69 | image 7.59 | 2 min
+ep   5 | env steps   25050 | train return    4.5 | imag return 3907.95 | image 7.22 | 2 min | EVAL return    7.6
+ep   6 | env steps   26052 | train return    4.5 | imag return 7365.53 | image 6.72 | 2 min
+ep   7 | env steps   27054 | train return   11.6 | imag return 12417.52 | image 7.59 | 3 min
+ep   8 | env steps   28056 | train return   26.3 | imag return 19814.58 | image 6.86 | 3 min
+ep   9 | env steps   29058 | train return   30.3 | imag return 28709.33 | image 6.46 | 4 min
+ep  10 | env steps   30060 | train return    4.0 | imag return 40931.61 | image 6.82 | 4 min | EVAL return    4.1
+ep  11 | env steps   31062 | train return   68.8 | imag return 56809.78 | image 6.19 | 4 min
+ep  12 | env steps   32064 | train return   34.2 | imag return 77539.00 | image 6.23 | 5 min
+ep  13 | env steps   33066 | train return   28.4 | imag return 100592.70 | image 5.90 | 5 min
+ep  14 | env steps   34068 | train return   28.7 | imag return 131784.33 | image 7.27 | 5 min
+ep  15 | env steps   35070 | train return   29.9 | imag return 169721.20 | image 6.92 | 6 min | EVAL return   24.7
+ep  16 | env steps   36072 | train return   25.0 | imag return 210798.50 | image 5.90 | 6 min
+ep  17 | env steps   37074 | train return   30.2 | imag return 259659.48 | image 5.65 | 7 min
+ep  18 | env steps   38076 | train return   31.6 | imag return 323528.41 | image 6.04 | 7 min
+ep  19 | env steps   39078 | train return   23.8 | imag return 394712.06 | image 6.44 | 7 min
+ep  20 | env steps   40080 | train return   33.6 | imag return 473026.66 | image 6.41 | 8 min | EVAL return   29.8
+ep  21 | env steps   41082 | train return   24.2 | imag return 551452.44 | image 5.87 | 8 min
+ep  22 | env steps   42084 | train return   23.0 | imag return 655034.62 | image 6.76 | 9 min
+ep  23 | env steps   43086 | train return   34.0 | imag return 786817.19 | image 6.21 | 9 min
+ep  24 | env steps   44088 | train return   24.1 | imag return 933485.94 | image 5.48 | 9 min
+ep  25 | env steps   45090 | train return   22.8 | imag return 1061753.38 | image 5.87 | 10 min | EVAL return   29.8
+ep  26 | env steps   46092 | train return   28.9 | imag return 1242230.88 | image 5.27 | 10 min
+ep  27 | env steps   47094 | train return   33.4 | imag return 1450249.00 | image 5.47 | 11 min
+ep  28 | env steps   48096 | train return   24.0 | imag return 1631167.62 | image 6.23 | 11 min
+ep  29 | env steps   49098 | train return   31.0 | imag return 1878432.25 | image 6.49 | 11 min
+ep  30 | env steps   50100 | train return   34.2 | imag return 2100606.00 | image 6.23 | 12 min | EVAL return   60.4
+ep  31 | env steps   51102 | train return   26.8 | imag return 2394340.25 | image 5.96 | 12 min
+ep  32 | env steps   52104 | train return   30.6 | imag return 2682516.25 | image 6.27 | 13 min
+ep  33 | env steps   53106 | train return   24.2 | imag return 3009753.75 | image 5.73 | 13 min
+ep  34 | env steps   54108 | train return   33.2 | imag return 3406570.25 | image 6.01 | 13 min
+ep  35 | env steps   55110 | train return   26.4 | imag return 3711251.75 | image 6.00 | 14 min | EVAL return   30.4
+ep  36 | env steps   56112 | train return   32.5 | imag return 4204534.50 | image 5.66 | 14 min
+ep  37 | env steps   57114 | train return   34.9 | imag return 4623850.50 | image 6.07 | 14 min
+ep  38 | env steps   58116 | train return   35.0 | imag return 5232738.00 | image 5.26 | 15 min
+ep  39 | env steps   59118 | train return   34.4 | imag return 5706167.50 | image 4.95 | 15 min
+ep  40 | env steps   60120 | train return   26.8 | imag return 6264607.00 | image 5.31 | 16 min | EVAL return   26.0
+ep  41 | env steps   61122 | train return   33.6 | imag return 6745236.50 | image 4.76 | 16 min
+ep  42 | env steps   62124 | train return   25.5 | imag return 7447615.50 | image 5.23 | 16 min
+ep  43 | env steps   63126 | train return   26.7 | imag return 8308104.50 | image 4.83 | 17 min
+ep  44 | env steps   64128 | train return   33.9 | imag return 8976886.00 | image 4.67 | 17 min
+ep  45 | env steps   65130 | train return   33.6 | imag return 9845099.00 | image 4.69 | 18 min | EVAL return   29.4
+ep  46 | env steps   66132 | train return   26.7 | imag return 10626348.00 | image 4.10 | 18 min
+ep  47 | env steps   67134 | train return   33.5 | imag return 11497672.00 | image 4.32 | 18 min
+ep  48 | env steps   68136 | train return   32.6 | imag return 12745588.00 | image 5.13 | 19 min
+ep  49 | env steps   69138 | train return   26.3 | imag return 13357877.00 | image 4.94 | 19 min
+ep  50 | env steps   70140 | train return   26.7 | imag return 14807256.00 | image 4.24 | 19 min | EVAL return   23.1
+ep  51 | env steps   71142 | train return   35.2 | imag return 15881383.00 | image 4.63 | 20 min
+ep  52 | env steps   72144 | train return   26.7 | imag return 17396626.00 | image 4.43 | 20 min
+ep  53 | env steps   73146 | train return   26.6 | imag return 18764548.00 | image 4.34 | 21 min
+ep  54 | env steps   74148 | train return   28.5 | imag return 20103690.00 | image 5.06 | 21 min
+ep  55 | env steps   75150 | train return   35.1 | imag return 21427902.00 | image 5.29 | 21 min | EVAL return   25.0
+ep  56 | env steps   76152 | train return   33.9 | imag return 22794620.00 | image 4.00 | 22 min
+ep  57 | env steps   77154 | train return   27.0 | imag return 24631112.00 | image 4.58 | 22 min
+ep  58 | env steps   78156 | train return   34.2 | imag return 25619202.00 | image 5.06 | 23 min
+ep  59 | env steps   79158 | train return   27.2 | imag return 27635694.00 | image 4.69 | 23 min
+ep  60 | env steps   80160 | train return   27.6 | imag return 29230922.00 | image 4.56 | 23 min | EVAL return   28.4
+ep  61 | env steps   81162 | train return   35.2 | imag return 31727046.00 | image 4.49 | 24 min
+ep  62 | env steps   82164 | train return   38.9 | imag return 33776916.00 | image 4.03 | 24 min
+ep  63 | env steps   83166 | train return   25.9 | imag return 35704648.00 | image 4.42 | 25 min
+ep  64 | env steps   84168 | train return   32.1 | imag return 38340564.00 | image 4.50 | 25 min
+ep  65 | env steps   85170 | train return   32.8 | imag return 41036904.00 | image 4.54 | 25 min | EVAL return   22.9
+ep  66 | env steps   86172 | train return   33.9 | imag return 43870260.00 | image 4.48 | 26 min
+ep  67 | env steps   87174 | train return   33.0 | imag return 45560656.00 | image 4.09 | 26 min
+ep  68 | env steps   88176 | train return   25.6 | imag return 49583004.00 | image 4.79 | 27 min
+ep  69 | env steps   89178 | train return   32.2 | imag return 51863384.00 | image 4.71 | 27 min
+ep  70 | env steps   90180 | train return   26.3 | imag return 56233516.00 | image 3.63 | 27 min | EVAL return   24.1
+ep  71 | env steps   91182 | train return   31.2 | imag return 59110148.00 | image 4.00 | 28 min
+ep  72 | env steps   92184 | train return   31.5 | imag return 63339700.00 | image 3.69 | 28 min
+ep  73 | env steps   93186 | train return   25.8 | imag return 65884048.00 | image 4.05 | 28 min
+ep  74 | env steps   94188 | train return   22.9 | imag return 70278888.00 | image 3.73 | 29 min
+ep  75 | env steps   95190 | train return   25.8 | imag return 72899552.00 | image 4.61 | 29 min | EVAL return   27.8
+ep  76 | env steps   96192 | train return   25.8 | imag return 78386440.00 | image 3.61 | 30 min
+ep  77 | env steps   97194 | train return   30.7 | imag return 81251144.00 | image 4.13 | 30 min
+ep  78 | env steps   98196 | train return   26.2 | imag return 86383208.00 | image 3.97 | 30 min
+ep  79 | env steps   99198 | train return   26.6 | imag return 89257800.00 | image 3.34 | 31 min
+ep  80 | env steps  100200 | train return   31.9 | imag return 97104984.00 | image 3.94 | 31 min | EVAL return   24.0
+ep  81 | env steps  101202 | train return   30.4 | imag return 100650272.00 | image 3.51 | 32 min
+ep  82 | env steps  102204 | train return   30.7 | imag return 106599432.00 | image 3.88 | 32 min
+ep  83 | env steps  103206 | train return   25.3 | imag return 114134432.00 | image 3.37 | 32 min
+ep  84 | env steps  104208 | train return   26.6 | imag return 117793200.00 | image 3.86 | 33 min
+ep  85 | env steps  105210 | train return   32.2 | imag return 123393496.00 | image 3.08 | 33 min | EVAL return   30.2
+ep  86 | env steps  106212 | train return   30.8 | imag return 128633344.00 | image 3.61 | 34 min
+ep  87 | env steps  107214 | train return   30.8 | imag return 136330528.00 | image 3.64 | 34 min
+ep  88 | env steps  108216 | train return   25.7 | imag return 143570224.00 | image 3.59 | 34 min
+ep  89 | env steps  109218 | train return   30.9 | imag return 149208320.00 | image 3.73 | 35 min
+ep  90 | env steps  110220 | train return   30.4 | imag return 156674496.00 | image 3.99 | 35 min | EVAL return   25.8
+ep  91 | env steps  111222 | train return   27.0 | imag return 163741472.00 | image 3.48 | 36 min
+ep  92 | env steps  112224 | train return   29.8 | imag return 170015248.00 | image 3.64 | 36 min
+ep  93 | env steps  113226 | train return   28.5 | imag return 179217824.00 | image 3.68 | 36 min
+ep  94 | env steps  114228 | train return   31.3 | imag return 185218400.00 | image 3.58 | 37 min
+ep  95 | env steps  115230 | train return   31.4 | imag return 193074832.00 | image 2.95 | 37 min | EVAL return   27.5
+ep  96 | env steps  116232 | train return   31.9 | imag return 199340416.00 | image 3.20 | 37 min
+ep  97 | env steps  117234 | train return   31.0 | imag return 208440928.00 | image 3.73 | 38 min
+ep  98 | env steps  118236 | train return   25.9 | imag return 220936592.00 | image 3.13 | 38 min
+ep  99 | env steps  119238 | train return   31.1 | imag return 226807152.00 | image 3.46 | 39 min
+ep 100 | env steps  120240 | train return   29.9 | imag return 238831088.00 | image 2.82 | 39 min | EVAL return   26.8
+ep 101 | env steps  121242 | train return   29.8 | imag return 245827872.00 | image 3.29 | 39 min
+ep 102 | env steps  122244 | train return   29.6 | imag return 255044624.00 | image 2.86 | 40 min
+ep 103 | env steps  123246 | train return   31.0 | imag return 266991392.00 | image 2.95 | 40 min
+ep 104 | env steps  124248 | train return   29.2 | imag return 277173696.00 | image 3.14 | 41 min
+ep 105 | env steps  125250 | train return   30.1 | imag return 284880736.00 | image 2.84 | 41 min | EVAL return   21.9
+ep 106 | env steps  126252 | train return   30.7 | imag return 294267744.00 | image 3.31 | 41 min
+ep 107 | env steps  127254 | train return   24.0 | imag return 314875712.00 | image 3.21 | 42 min
+ep 108 | env steps  128256 | train return   30.3 | imag return 322687008.00 | image 3.40 | 42 min
+ep 109 | env steps  129258 | train return   24.5 | imag return 335233888.00 | image 2.90 | 43 min
+ep 110 | env steps  130260 | train return   31.2 | imag return 341098496.00 | image 3.05 | 43 min | EVAL return   23.1
+ep 111 | env steps  131262 | train return   25.1 | imag return 352779296.00 | image 3.48 | 43 min
+ep 112 | env steps  132264 | train return   24.2 | imag return 377293504.00 | image 3.06 | 44 min
+ep 113 | env steps  133266 | train return   30.4 | imag return 382202496.00 | image 3.32 | 44 min
+ep 114 | env steps  134268 | train return   30.7 | imag return 401318048.00 | image 2.89 | 45 min
+ep 115 | env steps  135270 | train return   31.0 | imag return 404032128.00 | image 3.30 | 45 min | EVAL return   23.2
+ep 116 | env steps  136272 | train return   23.5 | imag return 426691136.00 | image 3.26 | 45 min
+ep 117 | env steps  137274 | train return   31.0 | imag return 439233696.00 | image 2.58 | 46 min
+ep 118 | env steps  138276 | train return   30.8 | imag return 459857024.00 | image 3.25 | 46 min
+ep 119 | env steps  139278 | train return   31.8 | imag return 468149312.00 | image 2.92 | 46 min
+ep 120 | env steps  140280 | train return   30.8 | imag return 483177856.00 | image 3.03 | 47 min | EVAL return   37.5
+ep 121 | env steps  141282 | train return   29.9 | imag return 508518816.00 | image 2.48 | 47 min
+ep 122 | env steps  142284 | train return   30.2 | imag return 495192384.00 | image 3.27 | 48 min
+ep 123 | env steps  143286 | train return   32.0 | imag return 524900704.00 | image 3.54 | 48 min
+ep 124 | env steps  144288 | train return   23.7 | imag return 555107904.00 | image 2.73 | 48 min
+ep 125 | env steps  145290 | train return   31.6 | imag return 557599552.00 | image 3.12 | 49 min | EVAL return   24.7
+ep 126 | env steps  146292 | train return   30.2 | imag return 578791552.00 | image 2.68 | 49 min
+ep 127 | env steps  147294 | train return   32.0 | imag return 596466944.00 | image 2.99 | 50 min
+ep 128 | env steps  148296 | train return   31.1 | imag return 622473792.00 | image 2.81 | 50 min
+ep 129 | env steps  149298 | train return   35.1 | imag return 641298816.00 | image 2.90 | 50 min
+ep 130 | env steps  150300 | train return   23.3 | imag return 657483456.00 | image 2.84 | 51 min | EVAL return   24.1
+ep 131 | env steps  151302 | train return   30.5 | imag return 672482048.00 | image 3.88 | 51 min
+ep 132 | env steps  152304 | train return   23.6 | imag return 700628096.00 | image 1.98 | 52 min
+ep 133 | env steps  153306 | train return   26.1 | imag return 736797952.00 | image 2.74 | 52 min
+ep 134 | env steps  154308 | train return   30.8 | imag return 753564544.00 | image 2.68 | 52 min
+ep 135 | env steps  155310 | train return   24.8 | imag return 761904192.00 | image 2.96 | 53 min | EVAL return   25.7
+ep 136 | env steps  156312 | train return   24.1 | imag return 783512256.00 | image 3.11 | 53 min
+ep 137 | env steps  157314 | train return   33.0 | imag return 812280192.00 | image 2.73 | 54 min
+ep 138 | env steps  158316 | train return   30.7 | imag return 836664896.00 | image 2.72 | 54 min
+ep 139 | env steps  159318 | train return   23.3 | imag return 852431360.00 | image 2.85 | 54 min
+ep 140 | env steps  160320 | train return   26.8 | imag return 878681408.00 | image 2.83 | 55 min | EVAL return   28.0
+ep 141 | env steps  161322 | train return   29.7 | imag return 891591040.00 | image 3.59 | 55 min
+ep 142 | env steps  162324 | train return   28.8 | imag return 947244416.00 | image 2.47 | 55 min
+ep 143 | env steps  163326 | train return   23.6 | imag return 963386816.00 | image 2.85 | 56 min
+ep 144 | env steps  164328 | train return   31.0 | imag return 992650304.00 | image 2.55 | 56 min
+ep 145 | env steps  165330 | train return   23.5 | imag return 1034723520.00 | image 1.96 | 57 min | EVAL return   22.0
+ep 146 | env steps  166332 | train return   30.2 | imag return 1043319488.00 | image 2.83 | 57 min
+ep 147 | env steps  167334 | train return   30.3 | imag return 1063344448.00 | image 2.83 | 57 min
+ep 148 | env steps  168336 | train return   29.9 | imag return 1112171904.00 | image 3.56 | 58 min
+ep 149 | env steps  169338 | train return   29.8 | imag return 1090433024.00 | image 2.57 | 58 min
+ep 150 | env steps  170340 | train return   30.8 | imag return 1145570944.00 | image 2.67 | 59 min | EVAL return   27.3
+ep 151 | env steps  171342 | train return   31.2 | imag return 1185468032.00 | image 2.60 | 59 min
+ep 152 | env steps  172344 | train return   30.5 | imag return 1250413824.00 | image 2.26 | 59 min
+ep 153 | env steps  173346 | train return   29.6 | imag return 1239811200.00 | image 2.40 | 60 min
+ep 154 | env steps  174348 | train return   30.1 | imag return 1301225856.00 | image 2.41 | 60 min
+ep 155 | env steps  175350 | train return   30.3 | imag return 1319138560.00 | image 2.64 | 61 min | EVAL return   26.7
+ep 156 | env steps  176352 | train return   31.4 | imag return 1310084352.00 | image 3.77 | 61 min
+ep 157 | env steps  177354 | train return   30.0 | imag return 1372946048.00 | image 2.35 | 61 min
+ep 158 | env steps  178356 | train return   29.6 | imag return 1409307520.00 | image 3.06 | 62 min
+ep 159 | env steps  179358 | train return   30.2 | imag return 1465558272.00 | image 1.97 | 62 min
+ep 160 | env steps  180360 | train return   34.0 | imag return 1473734400.00 | image 3.37 | 63 min | EVAL return   30.6
+ep 161 | env steps  181362 | train return   30.6 | imag return 1521565568.00 | image 2.23 | 63 min
+ep 162 | env steps  182364 | train return   29.9 | imag return 1522562304.00 | image 2.40 | 63 min
+ep 163 | env steps  183366 | train return   28.1 | imag return 1591227264.00 | image 2.34 | 64 min
+ep 164 | env steps  184368 | train return   23.7 | imag return 1606270080.00 | image 3.00 | 64 min
+ep 165 | env steps  185370 | train return   31.1 | imag return 1658429824.00 | image 1.94 | 64 min | EVAL return   29.0
+ep 166 | env steps  186372 | train return   23.5 | imag return 1710799488.00 | image 2.31 | 65 min
+ep 167 | env steps  187374 | train return   51.1 | imag return 1752402304.00 | image 2.73 | 65 min
+ep 168 | env steps  188376 | train return   23.7 | imag return 1734805760.00 | image 2.20 | 66 min
+ep 169 | env steps  189378 | train return   44.6 | imag return 1828364160.00 | image 1.86 | 66 min
+ep 170 | env steps  190380 | train return   30.4 | imag return 1839786496.00 | image 1.61 | 66 min | EVAL return   22.4
+ep 171 | env steps  191382 | train return   30.2 | imag return 1917809280.00 | image 2.63 | 67 min
+ep 172 | env steps  192384 | train return   38.9 | imag return 1956539904.00 | image 2.19 | 67 min
+ep 173 | env steps  193386 | train return   39.7 | imag return 2026112896.00 | image 2.50 | 68 min
+ep 174 | env steps  194388 | train return   23.7 | imag return 2007252096.00 | image 2.71 | 68 min
+ep 175 | env steps  195390 | train return   31.6 | imag return 2036186240.00 | image 2.74 | 68 min | EVAL return   28.0
+ep 176 | env steps  196392 | train return   25.7 | imag return 2145824512.00 | image 2.72 | 69 min
+ep 177 | env steps  197394 | train return   30.1 | imag return 2221086464.00 | image 2.19 | 69 min
+ep 178 | env steps  198396 | train return   26.4 | imag return 2255502336.00 | image 2.98 | 70 min
+ep 179 | env steps  199398 | train return   27.0 | imag return 2263055360.00 | image 1.96 | 70 min
+ep 180 | env steps  200400 | train return   30.2 | imag return 2307200768.00 | image 2.98 | 70 min | EVAL return   43.1
+ep 181 | env steps  201402 | train return   34.9 | imag return 2355681792.00 | image 2.53 | 71 min
+ep 182 | env steps  202404 | train return   35.4 | imag return 2399478272.00 | image 1.77 | 71 min
+ep 183 | env steps  203406 | train return   30.5 | imag return 2497565184.00 | image 1.85 | 72 min
+ep 184 | env steps  204408 | train return   30.5 | imag return 2535626240.00 | image 1.81 | 72 min
+ep 185 | env steps  205410 | train return   25.3 | imag return 2553839104.00 | image 2.21 | 72 min | EVAL return   41.2
+ep 186 | env steps  206412 | train return   30.0 | imag return 2599032064.00 | image 3.02 | 73 min
+ep 187 | env steps  207414 | train return   23.0 | imag return 2670810368.00 | image 2.96 | 73 min
+ep 188 | env steps  208416 | train return   29.8 | imag return 2718331648.00 | image 2.84 | 73 min
+ep 189 | env steps  209418 | train return   29.9 | imag return 2716504064.00 | image 1.98 | 74 min
+ep 190 | env steps  210420 | train return   29.9 | imag return 2836023296.00 | image 2.85 | 74 min | EVAL return   30.6
+ep 191 | env steps  211422 | train return   29.8 | imag return 2801362176.00 | image 2.96 | 75 min
+ep 192 | env steps  212424 | train return   34.2 | imag return 2968533248.00 | image 2.50 | 75 min
+ep 193 | env steps  213426 | train return   30.8 | imag return 2987987200.00 | image 1.92 | 75 min
+ep 194 | env steps  214428 | train return   29.0 | imag return 3083036928.00 | image 2.10 | 76 min
+ep 195 | env steps  215430 | train return   34.6 | imag return 3139877376.00 | image 2.15 | 76 min | EVAL return   22.7
+ep 196 | env steps  216432 | train return   62.0 | imag return 3181200896.00 | image 2.19 | 77 min
+ep 197 | env steps  217434 | train return   30.1 | imag return 3327050240.00 | image 1.52 | 77 min
+ep 198 | env steps  218436 | train return   23.1 | imag return 3318367488.00 | image 2.01 | 77 min
+ep 199 | env steps  219438 | train return   29.7 | imag return 3235139840.00 | image 2.55 | 78 min
+ep 200 | env steps  220440 | train return   22.9 | imag return 3516302848.00 | image 2.04 | 78 min | EVAL return   24.1
+ep 201 | env steps  221442 | train return   24.3 | imag return 3549811200.00 | image 2.32 | 79 min
+ep 202 | env steps  222444 | train return   29.8 | imag return 3473498112.00 | image 2.61 | 79 min
+ep 203 | env steps  223446 | train return   22.6 | imag return 3654368256.00 | image 1.93 | 79 min
+ep 204 | env steps  224448 | train return   23.7 | imag return 3713570304.00 | image 2.00 | 80 min
+ep 205 | env steps  225450 | train return   29.7 | imag return 3814347008.00 | image 2.10 | 80 min | EVAL return   38.7
+ep 206 | env steps  226452 | train return   24.0 | imag return 3873910528.00 | image 1.73 | 80 min
+ep 207 | env steps  227454 | train return   30.1 | imag return 3928113920.00 | image 2.45 | 81 min
+ep 208 | env steps  228456 | train return   26.5 | imag return 3944232448.00 | image 2.38 | 81 min
+ep 209 | env steps  229458 | train return   30.8 | imag return 4089221376.00 | image 2.47 | 82 min
+ep 210 | env steps  230460 | train return   23.0 | imag return 4126224640.00 | image 2.34 | 82 min | EVAL return   23.6
+ep 211 | env steps  231462 | train return   30.4 | imag return 4258322944.00 | image 2.43 | 82 min
+ep 212 | env steps  232464 | train return   30.0 | imag return 4239984640.00 | image 2.30 | 83 min
+ep 213 | env steps  233466 | train return   30.5 | imag return 4404408832.00 | image 2.29 | 83 min
+ep 214 | env steps  234468 | train return   30.7 | imag return 4412096512.00 | image 2.25 | 84 min
+ep 215 | env steps  235470 | train return   31.4 | imag return 4518264320.00 | image 1.70 | 84 min | EVAL return   54.4
+ep 216 | env steps  236472 | train return   30.8 | imag return 4725959680.00 | image 2.20 | 84 min
+ep 217 | env steps  237474 | train return   29.3 | imag return 4723615232.00 | image 2.36 | 85 min
+ep 218 | env steps  238476 | train return   29.8 | imag return 4822704128.00 | image 1.87 | 85 min
+ep 219 | env steps  239478 | train return   23.5 | imag return 4841474048.00 | image 2.24 | 86 min
+ep 220 | env steps  240480 | train return   58.2 | imag return 4896857600.00 | image 2.46 | 86 min | EVAL return   26.0
+ep 221 | env steps  241482 | train return   29.3 | imag return 5007030272.00 | image 2.89 | 86 min
+ep 222 | env steps  242484 | train return   30.0 | imag return 5045639680.00 | image 2.38 | 87 min
+ep 223 | env steps  243486 | train return   29.9 | imag return 5089999872.00 | image 1.57 | 87 min
+ep 224 | env steps  244488 | train return   23.1 | imag return 5200207872.00 | image 1.98 | 88 min
+ep 225 | env steps  245490 | train return   31.6 | imag return 5330751488.00 | image 2.39 | 88 min | EVAL return   29.3
+ep 226 | env steps  246492 | train return   24.2 | imag return 5492047872.00 | image 2.40 | 88 min
+ep 227 | env steps  247494 | train return   22.8 | imag return 5666064384.00 | image 1.97 | 89 min
+ep 228 | env steps  248496 | train return   29.4 | imag return 5751465472.00 | image 2.26 | 89 min
+ep 229 | env steps  249498 | train return   30.6 | imag return 5818268672.00 | image 1.74 | 89 min
+ep 230 | env steps  250500 | train return   27.6 | imag return 5902918144.00 | image 2.69 | 90 min | EVAL return   31.0
+ep 231 | env steps  251502 | train return   29.8 | imag return 6005519872.00 | image 1.71 | 90 min
+ep 232 | env steps  252504 | train return   29.9 | imag return 6138195456.00 | image 1.74 | 91 min
+ep 233 | env steps  253506 | train return   28.1 | imag return 6198342144.00 | image 1.84 | 91 min
+ep 234 | env steps  254508 | train return   30.3 | imag return 6248409600.00 | image 2.14 | 91 min
+ep 235 | env steps  255510 | train return   30.2 | imag return 6439863808.00 | image 2.02 | 92 min | EVAL return   29.0
+ep 236 | env steps  256512 | train return   22.9 | imag return 6336769024.00 | image 2.06 | 92 min
+ep 237 | env steps  257514 | train return   24.7 | imag return 6560043008.00 | image 1.89 | 93 min
+ep 238 | env steps  258516 | train return   29.3 | imag return 6576982528.00 | image 1.93 | 93 min
+ep 239 | env steps  259518 | train return   30.2 | imag return 6651458560.00 | image 1.82 | 93 min
+ep 240 | env steps  260520 | train return   29.1 | imag return 6820396032.00 | image 1.70 | 94 min | EVAL return   58.6
+ep 241 | env steps  261522 | train return   29.4 | imag return 7035975680.00 | image 1.98 | 94 min
+ep 242 | env steps  262524 | train return   30.8 | imag return 7054923776.00 | image 1.57 | 95 min
+ep 243 | env steps  263526 | train return   28.8 | imag return 7152548352.00 | image 1.95 | 95 min
+ep 244 | env steps  264528 | train return   69.9 | imag return 7255526912.00 | image 1.82 | 95 min
+ep 245 | env steps  265530 | train return   23.3 | imag return 7354964992.00 | image 2.18 | 96 min | EVAL return   29.8
+ep 246 | env steps  266532 | train return   31.2 | imag return 7468114432.00 | image 2.14 | 96 min
+ep 247 | env steps  267534 | train return   28.9 | imag return 7625680896.00 | image 2.26 | 96 min
+ep 248 | env steps  268536 | train return   62.7 | imag return 7816537088.00 | image 2.08 | 97 min
+ep 249 | env steps  269538 | train return   24.1 | imag return 7746081792.00 | image 2.15 | 97 min
+ep 250 | env steps  270540 | train return   22.9 | imag return 7935228416.00 | image 2.31 | 98 min | EVAL return   32.1
+ep 251 | env steps  271542 | train return   22.8 | imag return 8128144896.00 | image 1.68 | 98 min
+ep 252 | env steps  272544 | train return   30.4 | imag return 8174199808.00 | image 2.34 | 98 min
+ep 253 | env steps  273546 | train return   33.3 | imag return 8520296960.00 | image 1.77 | 99 min
+ep 254 | env steps  274548 | train return   30.5 | imag return 8475615744.00 | image 1.75 | 99 min
+ep 255 | env steps  275550 | train return   29.9 | imag return 8238003200.00 | image 2.86 | 100 min | EVAL return   38.0
+ep 256 | env steps  276552 | train return   30.3 | imag return 8796563456.00 | image 1.80 | 100 min
+ep 257 | env steps  277554 | train return   30.1 | imag return 8569555968.00 | image 2.61 | 100 min
+ep 258 | env steps  278556 | train return   30.9 | imag return 8889492480.00 | image 2.23 | 101 min
+ep 259 | env steps  279558 | train return   23.7 | imag return 8864855040.00 | image 2.30 | 101 min
+ep 260 | env steps  280560 | train return   23.6 | imag return 9320412160.00 | image 1.68 | 102 min | EVAL return   30.0
+ep 261 | env steps  281562 | train return   25.7 | imag return 9407193088.00 | image 1.32 | 102 min
+ep 262 | env steps  282564 | train return   43.2 | imag return 9389618176.00 | image 2.01 | 102 min
+ep 263 | env steps  283566 | train return   30.5 | imag return 9574198272.00 | image 1.71 | 103 min
+ep 264 | env steps  284568 | train return   66.8 | imag return 9629340672.00 | image 2.65 | 103 min
+ep 265 | env steps  285570 | train return   30.5 | imag return 10110679040.00 | image 1.61 | 103 min | EVAL return   26.7
+ep 266 | env steps  286572 | train return   29.0 | imag return 10076272640.00 | image 2.01 | 104 min
+ep 267 | env steps  287574 | train return   23.5 | imag return 10159373312.00 | image 2.10 | 104 min
+ep 268 | env steps  288576 | train return   30.0 | imag return 10367671296.00 | image 2.33 | 105 min
+ep 269 | env steps  289578 | train return   31.6 | imag return 10197769216.00 | image 1.60 | 105 min
+ep 270 | env steps  290580 | train return   22.0 | imag return 10680033280.00 | image 1.44 | 105 min | EVAL return   27.1
+ep 271 | env steps  291582 | train return   31.3 | imag return 11040910336.00 | image 1.73 | 106 min
+ep 272 | env steps  292584 | train return   29.5 | imag return 11015634944.00 | image 1.41 | 106 min
+ep 273 | env steps  293586 | train return   30.8 | imag return 11119256576.00 | image 2.35 | 107 min
+ep 274 | env steps  294588 | train return   26.5 | imag return 11101114368.00 | image 1.96 | 107 min
+ep 275 | env steps  295590 | train return   65.2 | imag return 11309677568.00 | image 1.97 | 107 min | EVAL return   25.2
+ep 276 | env steps  296592 | train return   30.4 | imag return 11624737792.00 | image 1.44 | 108 min
+ep 277 | env steps  297594 | train return   32.1 | imag return 11659193344.00 | image 2.06 | 108 min
+ep 278 | env steps  298596 | train return   30.0 | imag return 12203910144.00 | image 1.65 | 109 min
+ep 279 | env steps  299598 | train return   31.5 | imag return 12021594112.00 | image 2.22 | 109 min
+ep 280 | env steps  300600 | train return   30.9 | imag return 12229175296.00 | image 2.39 | 109 min | EVAL return   26.2
+ep 281 | env steps  301602 | train return   30.0 | imag return 12581918720.00 | image 1.36 | 110 min
+ep 282 | env steps  302604 | train return   23.1 | imag return 12542407680.00 | image 1.69 | 110 min
+ep 283 | env steps  303606 | train return   23.3 | imag return 12515108864.00 | image 1.84 | 111 min
+ep 284 | env steps  304608 | train return   31.3 | imag return 13019698176.00 | image 1.57 | 111 min
+ep 285 | env steps  305610 | train return   35.6 | imag return 12704805888.00 | image 2.24 | 111 min | EVAL return   41.6
+ep 286 | env steps  306612 | train return   23.0 | imag return 13157770240.00 | image 1.94 | 112 min
+ep 287 | env steps  307614 | train return   32.2 | imag return 13191818240.00 | image 1.88 | 112 min
+ep 288 | env steps  308616 | train return   29.6 | imag return 13684550656.00 | image 2.11 | 112 min
+ep 289 | env steps  309618 | train return   31.3 | imag return 13572379648.00 | image 2.78 | 113 min
+ep 290 | env steps  310620 | train return   22.9 | imag return 14060781568.00 | image 1.64 | 113 min | EVAL return   35.9
+ep 291 | env steps  311622 | train return   33.7 | imag return 14136750080.00 | image 1.75 | 114 min
+ep 292 | env steps  312624 | train return   51.6 | imag return 14476192768.00 | image 1.50 | 114 min
+ep 293 | env steps  313626 | train return   67.7 | imag return 14386121728.00 | image 1.62 | 114 min
+ep 294 | env steps  314628 | train return   38.2 | imag return 14698309632.00 | image 2.34 | 115 min
+ep 295 | env steps  315630 | train return   30.4 | imag return 14647366656.00 | image 1.75 | 115 min | EVAL return   34.7
+ep 296 | env steps  316632 | train return   64.0 | imag return 15180883968.00 | image 1.41 | 116 min
+ep 297 | env steps  317634 | train return   64.7 | imag return 15070492672.00 | image 1.68 | 116 min
+ep 298 | env steps  318636 | train return   40.4 | imag return 15187173376.00 | image 1.93 | 116 min
+ep 299 | env steps  319638 | train return   31.0 | imag return 15744132096.00 | image 1.71 | 117 min
+ep 300 | env steps  320640 | train return   42.3 | imag return 15804248064.00 | image 1.81 | 117 min | EVAL return   33.6
+ep 301 | env steps  321642 | train return   23.1 | imag return 16061497344.00 | image 1.66 | 118 min
+ep 302 | env steps  322644 | train return   22.7 | imag return 16323352576.00 | image 1.62 | 118 min
+ep 303 | env steps  323646 | train return   39.3 | imag return 16391042048.00 | image 1.67 | 118 min
+ep 304 | env steps  324648 | train return   25.1 | imag return 16684457984.00 | image 1.46 | 119 min
+ep 305 | env steps  325650 | train return   31.5 | imag return 17036200960.00 | image 1.86 | 119 min | EVAL return   64.4
+ep 306 | env steps  326652 | train return   25.3 | imag return 16846515200.00 | image 2.03 | 120 min
+ep 307 | env steps  327654 | train return   44.0 | imag return 17642053632.00 | image 0.94 | 120 min
+ep 308 | env steps  328656 | train return   23.4 | imag return 17407113216.00 | image 2.08 | 120 min
+ep 309 | env steps  329658 | train return   48.2 | imag return 17705656320.00 | image 1.61 | 121 min
+ep 310 | env steps  330660 | train return   56.1 | imag return 17966972928.00 | image 1.53 | 121 min | EVAL return   22.8
+ep 311 | env steps  331662 | train return   50.2 | imag return 17548779520.00 | image 1.93 | 121 min
+ep 312 | env steps  332664 | train return   29.7 | imag return 18173945856.00 | image 2.04 | 122 min
+ep 313 | env steps  333666 | train return   31.0 | imag return 18332911616.00 | image 1.70 | 122 min
+ep 314 | env steps  334668 | train return   39.1 | imag return 18584303616.00 | image 1.59 | 123 min
+ep 315 | env steps  335670 | train return   30.8 | imag return 19427637248.00 | image 1.14 | 123 min | EVAL return   34.2
+ep 316 | env steps  336672 | train return   33.0 | imag return 19270010880.00 | image 2.05 | 123 min
+ep 317 | env steps  337674 | train return   30.6 | imag return 19576666112.00 | image 1.58 | 124 min
+ep 318 | env steps  338676 | train return   60.9 | imag return 19627526144.00 | image 2.01 | 124 min
+ep 319 | env steps  339678 | train return   29.8 | imag return 19911587840.00 | image 1.79 | 125 min
+ep 320 | env steps  340680 | train return   30.2 | imag return 20536057856.00 | image 1.75 | 125 min | EVAL return   23.3
+ep 321 | env steps  341682 | train return   25.7 | imag return 20823941120.00 | image 1.27 | 125 min
+ep 322 | env steps  342684 | train return   24.3 | imag return 20928921600.00 | image 1.57 | 126 min
+ep 323 | env steps  343686 | train return   30.3 | imag return 21250013184.00 | image 1.79 | 126 min
+ep 324 | env steps  344688 | train return   34.9 | imag return 21500196864.00 | image 1.73 | 127 min
+ep 325 | env steps  345690 | train return   31.5 | imag return 21337499648.00 | image 2.24 | 127 min | EVAL return   31.3
+ep 326 | env steps  346692 | train return   30.3 | imag return 22437982208.00 | image 1.32 | 127 min
+ep 327 | env steps  347694 | train return   30.3 | imag return 21710333952.00 | image 2.30 | 128 min
+ep 328 | env steps  348696 | train return   29.3 | imag return 22263818240.00 | image 1.06 | 128 min
+ep 329 | env steps  349698 | train return   69.6 | imag return 22906300416.00 | image 2.16 | 128 min
+ep 330 | env steps  350700 | train return   25.1 | imag return 22457483264.00 | image 1.69 | 129 min | EVAL return   23.2
+ep 331 | env steps  351702 | train return   31.0 | imag return 21806237696.00 | image 1.78 | 129 min
+ep 332 | env steps  352704 | train return   24.6 | imag return 22681833472.00 | image 2.29 | 130 min
+ep 333 | env steps  353706 | train return   31.6 | imag return 24397121536.00 | image 1.26 | 130 min
+ep 334 | env steps  354708 | train return   44.8 | imag return 23115206656.00 | image 2.06 | 130 min
+ep 335 | env steps  355710 | train return   41.3 | imag return 24280238080.00 | image 2.14 | 131 min | EVAL return   41.6
+ep 336 | env steps  356712 | train return   34.7 | imag return 25464180736.00 | image 1.44 | 131 min
+ep 337 | env steps  357714 | train return   66.1 | imag return 25345361920.00 | image 1.70 | 132 min
+ep 338 | env steps  358716 | train return   29.7 | imag return 25047478272.00 | image 1.74 | 132 min
+ep 339 | env steps  359718 | train return   29.7 | imag return 26087663616.00 | image 1.97 | 132 min
+ep 340 | env steps  360720 | train return   30.5 | imag return 25796509696.00 | image 1.52 | 133 min | EVAL return   32.4
+ep 341 | env steps  361722 | train return   45.9 | imag return 25148583936.00 | image 1.87 | 133 min
+ep 342 | env steps  362724 | train return   30.1 | imag return 26264510464.00 | image 1.46 | 134 min
+ep 343 | env steps  363726 | train return   25.1 | imag return 26625468416.00 | image 1.67 | 134 min
+ep 344 | env steps  364728 | train return   24.8 | imag return 25960564736.00 | image 1.97 | 134 min
+ep 345 | env steps  365730 | train return   29.3 | imag return 27014234112.00 | image 1.99 | 135 min | EVAL return   45.9
+ep 346 | env steps  366732 | train return   31.3 | imag return 27587954688.00 | image 1.89 | 135 min
+ep 347 | env steps  367734 | train return   34.4 | imag return 27568443392.00 | image 1.90 | 136 min
+ep 348 | env steps  368736 | train return   31.1 | imag return 27162853376.00 | image 2.56 | 136 min
+ep 349 | env steps  369738 | train return   30.2 | imag return 28265596928.00 | image 1.82 | 136 min
+ep 350 | env steps  370740 | train return   30.4 | imag return 28251889664.00 | image 1.48 | 137 min | EVAL return   31.8
+ep 351 | env steps  371742 | train return   24.9 | imag return 28571748352.00 | image 1.32 | 137 min
+ep 352 | env steps  372744 | train return   30.7 | imag return 28159918080.00 | image 1.50 | 137 min
+ep 353 | env steps  373746 | train return   30.2 | imag return 28975579136.00 | image 1.58 | 138 min
+ep 354 | env steps  374748 | train return   24.2 | imag return 30105378816.00 | image 1.84 | 138 min
+ep 355 | env steps  375750 | train return   25.5 | imag return 29315655680.00 | image 1.62 | 139 min | EVAL return   22.7
+ep 356 | env steps  376752 | train return   30.2 | imag return 29670799360.00 | image 1.88 | 139 min
+ep 357 | env steps  377754 | train return   30.3 | imag return 30970542080.00 | image 1.31 | 139 min
+ep 358 | env steps  378756 | train return   30.8 | imag return 30243256320.00 | image 1.83 | 140 min
+ep 359 | env steps  379758 | train return   29.7 | imag return 30677313536.00 | image 1.49 | 140 min
+ep 360 | env steps  380760 | train return   30.2 | imag return 30824015872.00 | image 1.85 | 141 min | EVAL return   24.7
+ep 361 | env steps  381762 | train return   30.6 | imag return 32778582016.00 | image 1.82 | 141 min
+ep 362 | env steps  382764 | train return   30.0 | imag return 32898748416.00 | image 1.87 | 141 min
+ep 363 | env steps  383766 | train return   29.7 | imag return 32574746624.00 | image 1.56 | 142 min
+ep 364 | env steps  384768 | train return   29.6 | imag return 33138141184.00 | image 1.12 | 142 min
+ep 365 | env steps  385770 | train return   25.3 | imag return 33190866944.00 | image 1.60 | 143 min | EVAL return   22.9
+ep 366 | env steps  386772 | train return   26.4 | imag return 33132138496.00 | image 1.85 | 143 min
+ep 367 | env steps  387774 | train return   29.2 | imag return 34951901184.00 | image 1.11 | 143 min
+ep 368 | env steps  388776 | train return   29.7 | imag return 34789695488.00 | image 1.75 | 144 min
+ep 369 | env steps  389778 | train return   66.6 | imag return 34548121600.00 | image 1.68 | 144 min
+ep 370 | env steps  390780 | train return   31.2 | imag return 35535810560.00 | image 1.47 | 144 min | EVAL return   22.8
+ep 371 | env steps  391782 | train return   31.7 | imag return 34940985344.00 | image 2.15 | 145 min
+ep 372 | env steps  392784 | train return   30.1 | imag return 36755038208.00 | image 1.24 | 145 min
+ep 373 | env steps  393786 | train return   47.3 | imag return 36668649472.00 | image 2.25 | 146 min
+ep 374 | env steps  394788 | train return   25.1 | imag return 37298892800.00 | image 1.59 | 146 min
+ep 375 | env steps  395790 | train return   29.7 | imag return 37384859648.00 | image 1.68 | 146 min | EVAL return   32.6
+ep 376 | env steps  396792 | train return   25.7 | imag return 37842001920.00 | image 1.74 | 147 min
+ep 377 | env steps  397794 | train return   24.9 | imag return 36649656320.00 | image 1.55 | 147 min
+ep 378 | env steps  398796 | train return   31.4 | imag return 37493391360.00 | image 2.00 | 148 min
+ep 379 | env steps  399798 | train return   30.8 | imag return 37109628928.00 | image 2.07 | 148 min
+ep 380 | env steps  400800 | train return   25.7 | imag return 38081880064.00 | image 2.02 | 148 min | EVAL return   21.6
+ep 381 | env steps  401802 | train return   24.8 | imag return 40115863552.00 | image 1.46 | 149 min
+ep 382 | env steps  402804 | train return   30.6 | imag return 40490213376.00 | image 1.59 | 149 min
+ep 383 | env steps  403806 | train return   47.2 | imag return 40813666304.00 | image 1.48 | 150 min
+ep 384 | env steps  404808 | train return   24.3 | imag return 40153153536.00 | image 1.67 | 150 min
+ep 385 | env steps  405810 | train return   30.4 | imag return 39244828672.00 | image 1.88 | 150 min | EVAL return   31.6
+ep 386 | env steps  406812 | train return   46.2 | imag return 41266917376.00 | image 1.90 | 151 min
+ep 387 | env steps  407814 | train return   29.5 | imag return 39567704064.00 | image 1.95 | 151 min
+ep 388 | env steps  408816 | train return   32.7 | imag return 41344069632.00 | image 1.65 | 152 min
+ep 389 | env steps  409818 | train return   30.6 | imag return 42219687936.00 | image 1.71 | 152 min
+ep 390 | env steps  410820 | train return   29.9 | imag return 43082989568.00 | image 2.04 | 152 min | EVAL return   33.5
+ep 391 | env steps  411822 | train return   24.5 | imag return 43825405952.00 | image 2.03 | 153 min
+ep 392 | env steps  412824 | train return   25.0 | imag return 44445884416.00 | image 1.48 | 153 min
+ep 393 | env steps  413826 | train return   41.3 | imag return 45025415168.00 | image 1.69 | 153 min
+ep 394 | env steps  414828 | train return   29.9 | imag return 43472236544.00 | image 1.50 | 154 min
+ep 395 | env steps  415830 | train return   32.9 | imag return 45390872576.00 | image 1.63 | 154 min | EVAL return   22.4
+ep 396 | env steps  416832 | train return   51.6 | imag return 44280033280.00 | image 1.70 | 155 min
+ep 397 | env steps  417834 | train return   40.7 | imag return 45740920832.00 | image 1.83 | 155 min
+ep 398 | env steps  418836 | train return   28.1 | imag return 46746738688.00 | image 1.65 | 155 min
+ep 399 | env steps  419838 | train return   29.9 | imag return 46262284288.00 | image 1.25 | 156 min
+ep 400 | env steps  420840 | train return   30.4 | imag return 46807535616.00 | image 1.70 | 156 min | EVAL return   30.7
+ep 401 | env steps  421842 | train return   32.2 | imag return 47672942592.00 | image 1.45 | 157 min
+ep 402 | env steps  422844 | train return   31.2 | imag return 48429289472.00 | image 1.92 | 157 min
+ep 403 | env steps  423846 | train return   29.4 | imag return 47221387264.00 | image 1.31 | 157 min
+ep 404 | env steps  424848 | train return   25.4 | imag return 48289218560.00 | image 1.26 | 158 min
+ep 405 | env steps  425850 | train return   52.1 | imag return 48750780416.00 | image 2.29 | 158 min | EVAL return   32.0
+ep 406 | env steps  426852 | train return   29.3 | imag return 47675121664.00 | image 1.94 | 159 min
+ep 407 | env steps  427854 | train return   31.0 | imag return 51505954816.00 | image 1.46 | 159 min
+ep 408 | env steps  428856 | train return   27.0 | imag return 49606291456.00 | image 1.89 | 159 min
+ep 409 | env steps  429858 | train return   29.6 | imag return 50759380992.00 | image 1.36 | 160 min
+ep 410 | env steps  430860 | train return   25.0 | imag return 50941181952.00 | image 2.01 | 160 min | EVAL return   31.4
+ep 411 | env steps  431862 | train return   25.8 | imag return 51320401920.00 | image 1.95 | 161 min
+ep 412 | env steps  432864 | train return   25.1 | imag return 52436094976.00 | image 1.51 | 161 min
+ep 413 | env steps  433866 | train return   24.5 | imag return 54230450176.00 | image 2.12 | 161 min
+ep 414 | env steps  434868 | train return   25.5 | imag return 55310876672.00 | image 1.60 | 162 min
+ep 415 | env steps  435870 | train return   25.5 | imag return 55921582080.00 | image 1.87 | 162 min | EVAL return   31.5
+ep 416 | env steps  436872 | train return   39.9 | imag return 57456910336.00 | image 1.19 | 162 min
+ep 417 | env steps  437874 | train return   52.2 | imag return 56059174912.00 | image 1.42 | 163 min
+ep 418 | env steps  438876 | train return   29.9 | imag return 53069901824.00 | image 1.50 | 163 min
+ep 419 | env steps  439878 | train return   30.0 | imag return 54012637184.00 | image 1.56 | 164 min
+ep 420 | env steps  440880 | train return   37.2 | imag return 58453028864.00 | image 1.55 | 164 min | EVAL return   23.0
+ep 421 | env steps  441882 | train return   25.7 | imag return 58137079808.00 | image 1.89 | 164 min
+ep 422 | env steps  442884 | train return   44.1 | imag return 58518142976.00 | image 1.27 | 165 min
+ep 423 | env steps  443886 | train return   25.1 | imag return 57688883200.00 | image 1.73 | 165 min
+ep 424 | env steps  444888 | train return   29.9 | imag return 57003954176.00 | image 1.78 | 166 min
+ep 425 | env steps  445890 | train return   31.5 | imag return 58605854720.00 | image 1.65 | 166 min | EVAL return   33.9
+ep 426 | env steps  446892 | train return   32.5 | imag return 59558797312.00 | image 2.20 | 166 min
+ep 427 | env steps  447894 | train return   24.6 | imag return 58544943104.00 | image 2.02 | 167 min
+ep 428 | env steps  448896 | train return   59.6 | imag return 60300615680.00 | image 1.57 | 167 min
+ep 429 | env steps  449898 | train return   31.0 | imag return 59697364992.00 | image 2.29 | 168 min
+ep 430 | env steps  450900 | train return   23.7 | imag return 62604165120.00 | image 1.71 | 168 min | EVAL return   26.7
+ep 431 | env steps  451902 | train return   30.1 | imag return 62077222912.00 | image 1.32 | 168 min
+ep 432 | env steps  452904 | train return   24.7 | imag return 64757067776.00 | image 1.64 | 169 min
+ep 433 | env steps  453906 | train return   25.6 | imag return 63867097088.00 | image 1.68 | 169 min
+ep 434 | env steps  454908 | train return   44.8 | imag return 64181309440.00 | image 1.60 | 169 min
+ep 435 | env steps  455910 | train return   26.2 | imag return 64498171904.00 | image 1.21 | 170 min | EVAL return   39.9
+ep 436 | env steps  456912 | train return   26.1 | imag return 66439372800.00 | image 1.83 | 170 min
+ep 437 | env steps  457914 | train return   31.4 | imag return 66126897152.00 | image 1.86 | 171 min
+ep 438 | env steps  458916 | train return   25.2 | imag return 64699215872.00 | image 1.73 | 171 min
+ep 439 | env steps  459918 | train return   65.2 | imag return 66861731840.00 | image 1.28 | 171 min
+ep 440 | env steps  460920 | train return   30.1 | imag return 67570839552.00 | image 1.58 | 172 min | EVAL return   28.9
+ep 441 | env steps  461922 | train return   25.0 | imag return 67852861440.00 | image 1.52 | 172 min
+ep 442 | env steps  462924 | train return   30.3 | imag return 67336163328.00 | image 1.80 | 173 min
+ep 443 | env steps  463926 | train return   27.9 | imag return 69133410304.00 | image 1.40 | 173 min
+ep 444 | env steps  464928 | train return   25.6 | imag return 71983202304.00 | image 1.41 | 173 min
+ep 445 | env steps  465930 | train return   30.7 | imag return 69994364928.00 | image 1.41 | 174 min | EVAL return   23.4
+ep 446 | env steps  466932 | train return   40.7 | imag return 68690247680.00 | image 1.73 | 174 min
+ep 447 | env steps  467934 | train return   30.7 | imag return 70655680512.00 | image 1.91 | 175 min
+ep 448 | env steps  468936 | train return   41.7 | imag return 71065329664.00 | image 1.66 | 175 min
+ep 449 | env steps  469938 | train return   31.1 | imag return 72171429888.00 | image 1.80 | 175 min
+ep 450 | env steps  470940 | train return   25.9 | imag return 72610906112.00 | image 2.47 | 176 min | EVAL return   29.7
+ep 451 | env steps  471942 | train return   25.9 | imag return 72018829312.00 | image 2.09 | 176 min
+ep 452 | env steps  472944 | train return   75.0 | imag return 75658993664.00 | image 1.61 | 177 min
+ep 453 | env steps  473946 | train return   29.4 | imag return 75724554240.00 | image 2.25 | 177 min
+ep 454 | env steps  474948 | train return   25.5 | imag return 77225959424.00 | image 1.50 | 177 min
+ep 455 | env steps  475950 | train return   27.6 | imag return 73207316480.00 | image 2.24 | 178 min | EVAL return   27.5
+ep 456 | env steps  476952 | train return   35.0 | imag return 77136863232.00 | image 1.14 | 178 min
+ep 457 | env steps  477954 | train return   29.8 | imag return 72179851264.00 | image 1.59 | 178 min
+ep 458 | env steps  478956 | train return   30.3 | imag return 76901662720.00 | image 1.52 | 179 min
+ep 459 | env steps  479958 | train return   25.4 | imag return 76204965888.00 | image 2.32 | 179 min
+ep 460 | env steps  480960 | train return   33.7 | imag return 81141366784.00 | image 1.68 | 180 min | EVAL return   51.8
+ep 461 | env steps  481962 | train return   30.3 | imag return 81932673024.00 | image 1.65 | 180 min
+ep 462 | env steps  482964 | train return   29.2 | imag return 83117137920.00 | image 1.11 | 180 min
+ep 463 | env steps  483966 | train return   29.4 | imag return 79778029568.00 | image 1.83 | 181 min
+ep 464 | env steps  484968 | train return   30.5 | imag return 83956695040.00 | image 1.43 | 181 min
+ep 465 | env steps  485970 | train return   26.8 | imag return 81297653760.00 | image 1.92 | 182 min | EVAL return   42.8
+ep 466 | env steps  486972 | train return   26.1 | imag return 81718927360.00 | image 1.63 | 182 min
+ep 467 | env steps  487974 | train return   25.3 | imag return 84593156096.00 | image 1.68 | 182 min
+ep 468 | env steps  488976 | train return   30.2 | imag return 87223377920.00 | image 1.54 | 183 min
+ep 469 | env steps  489978 | train return   29.5 | imag return 82996281344.00 | image 1.66 | 183 min
+ep 470 | env steps  490980 | train return   25.3 | imag return 85920317440.00 | image 1.33 | 183 min | EVAL return   30.3
+ep 471 | env steps  491982 | train return   30.4 | imag return 85155930112.00 | image 1.63 | 184 min
+ep 472 | env steps  492984 | train return   30.1 | imag return 86030286848.00 | image 1.81 | 184 min
+ep 473 | env steps  493986 | train return   30.3 | imag return 88458117120.00 | image 1.61 | 185 min
+ep 474 | env steps  494988 | train return   30.3 | imag return 90417905664.00 | image 1.48 | 185 min
+ep 475 | env steps  495990 | train return   31.6 | imag return 92571394048.00 | image 1.29 | 185 min | EVAL return   27.2
+ep 476 | env steps  496992 | train return   30.1 | imag return 94542446592.00 | image 1.75 | 186 min
+ep 477 | env steps  497994 | train return   30.4 | imag return 92694880256.00 | image 1.55 | 186 min
+ep 478 | env steps  498996 | train return   25.4 | imag return 93245882368.00 | image 1.78 | 187 min
+ep 479 | env steps  499998 | train return   32.4 | imag return 95534596096.00 | image 1.11 | 187 min
+ep 480 | env steps  501000 | train return   31.1 | imag return 94384889856.00 | image 2.02 | 187 min | EVAL return   31.4
+ep 481 | env steps  502002 | train return   24.3 | imag return 94705164288.00 | image 1.61 | 188 min
+ep 482 | env steps  503004 | train return   24.7 | imag return 98124816384.00 | image 1.14 | 188 min
+ep 483 | env steps  504006 | train return   38.2 | imag return 95463604224.00 | image 1.16 | 189 min
+ep 484 | env steps  505008 | train return   30.3 | imag return 98420178944.00 | image 1.46 | 189 min
+ep 485 | env steps  506010 | train return   29.9 | imag return 96457850880.00 | image 1.10 | 189 min | EVAL return   10.2
+ep 486 | env steps  507012 | train return   25.6 | imag return 97997987840.00 | image 1.99 | 190 min
+ep 487 | env steps  508014 | train return   24.9 | imag return 102099165184.00 | image 1.84 | 190 min
+ep 488 | env steps  509016 | train return   26.0 | imag return 100854226944.00 | image 1.48 | 191 min
+ep 489 | env steps  510018 | train return   26.4 | imag return 98603081728.00 | image 1.75 | 191 min
+ep 490 | env steps  511020 | train return   20.4 | imag return 101402918912.00 | image 1.72 | 191 min | EVAL return   28.0
+ep 491 | env steps  512022 | train return   30.4 | imag return 103107665920.00 | image 1.93 | 192 min
+ep 492 | env steps  513024 | train return   25.5 | imag return 101638520832.00 | image 1.88 | 192 min
+ep 493 | env steps  514026 | train return   39.4 | imag return 102703079424.00 | image 1.85 | 192 min
+ep 494 | env steps  515028 | train return   29.5 | imag return 106927759360.00 | image 1.29 | 193 min
+ep 495 | env steps  516030 | train return   29.6 | imag return 110669012992.00 | image 1.39 | 193 min | EVAL return   28.4
+ep 496 | env steps  517032 | train return   29.4 | imag return 109347889152.00 | image 1.46 | 194 min
+ep 497 | env steps  518034 | train return   33.4 | imag return 106843742208.00 | image 1.48 | 194 min
+ep 498 | env steps  519036 | train return   30.5 | imag return 108964102144.00 | image 1.71 | 194 min
+ep 499 | env steps  520038 | train return   29.2 | imag return 105000632320.00 | image 1.78 | 195 min
+ep 500 | env steps  521040 | train return   25.2 | imag return 106468835328.00 | image 1.74 | 195 min | EVAL return   23.2
+ep 501 | env steps  522042 | train return   29.4 | imag return 113378983936.00 | image 1.99 | 196 min
+ep 502 | env steps  523044 | train return   28.3 | imag return 111680806912.00 | image 1.69 | 196 min
+ep 503 | env steps  524046 | train return   28.3 | imag return 115678715904.00 | image 1.65 | 196 min
+ep 504 | env steps  525048 | train return   25.2 | imag return 109624852480.00 | image 1.88 | 197 min
+ep 505 | env steps  526050 | train return   28.2 | imag return 118529613824.00 | image 1.35 | 197 min | EVAL return   22.7
+ep 506 | env steps  527052 | train return   41.1 | imag return 117016510464.00 | image 1.35 | 198 min
+ep 507 | env steps  528054 | train return   30.3 | imag return 117546033152.00 | image 1.57 | 198 min
+ep 508 | env steps  529056 | train return   29.5 | imag return 111925886976.00 | image 1.88 | 198 min
+ep 509 | env steps  530058 | train return   28.3 | imag return 111137849344.00 | image 2.03 | 199 min
+ep 510 | env steps  531060 | train return   30.5 | imag return 113939980288.00 | image 1.64 | 199 min | EVAL return   51.8
+ep 511 | env steps  532062 | train return   26.4 | imag return 120966946816.00 | image 1.18 | 199 min
+ep 512 | env steps  533064 | train return   28.9 | imag return 120004558848.00 | image 1.67 | 200 min
+ep 513 | env steps  534066 | train return   24.4 | imag return 123199004672.00 | image 1.39 | 200 min
+ep 514 | env steps  535068 | train return   27.8 | imag return 118000820224.00 | image 1.76 | 201 min
+ep 515 | env steps  536070 | train return   25.3 | imag return 123312160768.00 | image 1.41 | 201 min | EVAL return   23.3
+ep 516 | env steps  537072 | train return   26.5 | imag return 125057753088.00 | image 1.31 | 201 min
+ep 517 | env steps  538074 | train return   28.7 | imag return 126898667520.00 | image 1.38 | 202 min
+ep 518 | env steps  539076 | train return   40.2 | imag return 125272989696.00 | image 1.36 | 202 min
+ep 519 | env steps  540078 | train return   63.8 | imag return 124071133184.00 | image 1.75 | 203 min
+ep 520 | env steps  541080 | train return   25.5 | imag return 123689132032.00 | image 1.69 | 203 min | EVAL return   82.5
+ep 521 | env steps  542082 | train return   28.2 | imag return 127870664704.00 | image 1.45 | 203 min
+ep 522 | env steps  543084 | train return   49.6 | imag return 130362499072.00 | image 1.76 | 204 min
+ep 523 | env steps  544086 | train return   25.1 | imag return 129232060416.00 | image 1.95 | 204 min
+ep 524 | env steps  545088 | train return   25.3 | imag return 130647654400.00 | image 1.72 | 205 min
+ep 525 | env steps  546090 | train return   27.9 | imag return 126011998208.00 | image 1.71 | 205 min | EVAL return   22.4
+ep 526 | env steps  547092 | train return   24.4 | imag return 132812988416.00 | image 1.68 | 205 min
+ep 527 | env steps  548094 | train return   24.7 | imag return 126878334976.00 | image 1.98 | 206 min
+ep 528 | env steps  549096 | train return   29.1 | imag return 129597030400.00 | image 1.59 | 206 min
+ep 529 | env steps  550098 | train return   60.0 | imag return 138075701248.00 | image 1.24 | 206 min
+ep 530 | env steps  551100 | train return   26.7 | imag return 137472393216.00 | image 1.40 | 207 min | EVAL return   23.2
+ep 531 | env steps  552102 | train return   55.2 | imag return 132133519360.00 | image 1.61 | 207 min
+ep 532 | env steps  553104 | train return   25.6 | imag return 129104961536.00 | image 1.34 | 208 min
+ep 533 | env steps  554106 | train return   24.8 | imag return 127286870016.00 | image 1.35 | 208 min
+ep 534 | env steps  555108 | train return   46.0 | imag return 129387536384.00 | image 1.43 | 208 min
+ep 535 | env steps  556110 | train return   25.4 | imag return 131694452736.00 | image 1.73 | 209 min | EVAL return   22.8
+ep 536 | env steps  557112 | train return   40.2 | imag return 125305430016.00 | image 2.13 | 209 min
+ep 537 | env steps  558114 | train return   43.4 | imag return 132872896512.00 | image 1.61 | 210 min
+ep 538 | env steps  559116 | train return   25.4 | imag return 132884889600.00 | image 1.71 | 210 min
+ep 539 | env steps  560118 | train return   24.7 | imag return 130440298496.00 | image 1.48 | 210 min
+ep 540 | env steps  561120 | train return   31.5 | imag return 133949071360.00 | image 1.55 | 211 min | EVAL return   23.1
+ep 541 | env steps  562122 | train return   25.8 | imag return 133147803648.00 | image 1.95 | 211 min
+ep 542 | env steps  563124 | train return   56.6 | imag return 129524269056.00 | image 2.04 | 212 min
+ep 543 | env steps  564126 | train return   25.0 | imag return 132901158912.00 | image 2.03 | 212 min
+ep 544 | env steps  565128 | train return   24.4 | imag return 128892133376.00 | image 1.76 | 212 min
+ep 545 | env steps  566130 | train return   26.7 | imag return 133434900480.00 | image 1.47 | 213 min | EVAL return   22.1
+ep 546 | env steps  567132 | train return   28.0 | imag return 133893038080.00 | image 1.62 | 213 min
+ep 547 | env steps  568134 | train return   25.1 | imag return 136157134848.00 | image 1.25 | 214 min
+ep 548 | env steps  569136 | train return   25.2 | imag return 134228566016.00 | image 2.20 | 214 min
+ep 549 | env steps  570138 | train return   25.3 | imag return 133573648384.00 | image 2.06 | 214 min
+ep 550 | env steps  571140 | train return   28.8 | imag return 130804654080.00 | image 1.86 | 215 min | EVAL return   23.7
+ep 551 | env steps  572142 | train return   25.9 | imag return 133757329408.00 | image 1.10 | 215 min
+ep 552 | env steps  573144 | train return   24.1 | imag return 131987013632.00 | image 1.84 | 215 min
+ep 553 | env steps  574146 | train return   25.4 | imag return 136251080704.00 | image 1.65 | 216 min
+ep 554 | env steps  575148 | train return   24.8 | imag return 133362900992.00 | image 1.82 | 216 min
+ep 555 | env steps  576150 | train return   25.1 | imag return 141332185088.00 | image 1.14 | 217 min | EVAL return   25.1
+ep 556 | env steps  577152 | train return   25.0 | imag return 135157465088.00 | image 1.82 | 217 min
+ep 557 | env steps  578154 | train return   31.3 | imag return 138333847552.00 | image 1.70 | 217 min
+ep 558 | env steps  579156 | train return   25.1 | imag return 136880349184.00 | image 1.11 | 218 min
+ep 559 | env steps  580158 | train return   24.5 | imag return 136707907584.00 | image 2.08 | 218 min
+ep 560 | env steps  581160 | train return   28.2 | imag return 136557002752.00 | image 1.60 | 219 min | EVAL return   23.2
+ep 561 | env steps  582162 | train return   25.8 | imag return 134388195328.00 | image 1.37 | 219 min
+ep 562 | env steps  583164 | train return   26.5 | imag return 129070678016.00 | image 1.51 | 219 min
+ep 563 | env steps  584166 | train return   25.1 | imag return 133403590656.00 | image 1.86 | 220 min
+ep 564 | env steps  585168 | train return   23.9 | imag return 130414567424.00 | image 1.51 | 220 min
+ep 565 | env steps  586170 | train return   24.7 | imag return 137812328448.00 | image 1.41 | 221 min | EVAL return   24.6
+ep 566 | env steps  587172 | train return   56.0 | imag return 135719591936.00 | image 1.72 | 221 min
+ep 567 | env steps  588174 | train return   24.3 | imag return 132276248576.00 | image 1.84 | 221 min
+ep 568 | env steps  589176 | train return   25.5 | imag return 129737752576.00 | image 1.63 | 222 min
+ep 569 | env steps  590178 | train return   25.2 | imag return 137114894336.00 | image 1.43 | 222 min
+ep 570 | env steps  591180 | train return   24.7 | imag return 137155330048.00 | image 1.42 | 222 min | EVAL return   23.2
+ep 571 | env steps  592182 | train return   25.7 | imag return 143417458688.00 | image 1.55 | 223 min
+ep 572 | env steps  593184 | train return   25.3 | imag return 136024465408.00 | image 1.53 | 223 min
+ep 573 | env steps  594186 | train return   25.3 | imag return 138177380352.00 | image 1.52 | 224 min
+ep 574 | env steps  595188 | train return   25.8 | imag return 139201626112.00 | image 1.12 | 224 min
+ep 575 | env steps  596190 | train return   24.8 | imag return 135392935936.00 | image 1.70 | 224 min | EVAL return   33.2
+ep 576 | env steps  597192 | train return   32.0 | imag return 135794147328.00 | image 1.89 | 225 min
+ep 577 | env steps  598194 | train return   25.2 | imag return 136542347264.00 | image 1.71 | 225 min
+ep 578 | env steps  599196 | train return   25.7 | imag return 135078813696.00 | image 1.44 | 226 min
+ep 579 | env steps  600198 | train return   26.6 | imag return 141623050240.00 | image 1.93 | 226 min
+ep 580 | env steps  601200 | train return   24.7 | imag return 137283207168.00 | image 1.32 | 226 min | EVAL return   22.9
+ep 581 | env steps  602202 | train return   46.8 | imag return 136583561216.00 | image 1.88 | 227 min
+ep 582 | env steps  603204 | train return   30.6 | imag return 142420426752.00 | image 1.33 | 227 min
+ep 583 | env steps  604206 | train return   31.4 | imag return 140244795392.00 | image 1.44 | 228 min
+ep 584 | env steps  605208 | train return   24.7 | imag return 135791591424.00 | image 1.66 | 228 min
+ep 585 | env steps  606210 | train return   25.7 | imag return 133684076544.00 | image 2.13 | 228 min | EVAL return   25.7
+ep 586 | env steps  607212 | train return   26.0 | imag return 138031464448.00 | image 1.19 | 229 min
+ep 587 | env steps  608214 | train return   31.8 | imag return 143416508416.00 | image 1.28 | 229 min
+ep 588 | env steps  609216 | train return   24.9 | imag return 139211145216.00 | image 1.90 | 230 min
+ep 589 | env steps  610218 | train return   24.7 | imag return 130375884800.00 | image 1.90 | 230 min
+ep 590 | env steps  611220 | train return   25.9 | imag return 138070507520.00 | image 1.51 | 230 min | EVAL return   27.0
+ep 591 | env steps  612222 | train return   25.2 | imag return 138036887552.00 | image 1.20 | 231 min
+ep 592 | env steps  613224 | train return   25.3 | imag return 138821009408.00 | image 1.47 | 231 min
+ep 593 | env steps  614226 | train return   26.4 | imag return 140677644288.00 | image 1.19 | 231 min
+ep 594 | env steps  615228 | train return   24.7 | imag return 138549428224.00 | image 1.41 | 232 min
+ep 595 | env steps  616230 | train return   24.1 | imag return 136510021632.00 | image 1.98 | 232 min | EVAL return   55.6
+ep 596 | env steps  617232 | train return   32.5 | imag return 140741214208.00 | image 1.87 | 233 min
+ep 597 | env steps  618234 | train return   25.1 | imag return 139830689792.00 | image 1.64 | 233 min
+ep 598 | env steps  619236 | train return   24.5 | imag return 142561067008.00 | image 1.70 | 233 min
+ep 599 | env steps  620238 | train return   35.8 | imag return 134570319872.00 | image 2.03 | 234 min
+ep 600 | env steps  621240 | train return   24.3 | imag return 138297671680.00 | image 1.32 | 234 min | EVAL return   22.6
+ep 601 | env steps  622242 | train return   25.8 | imag return 138670882816.00 | image 1.89 | 235 min
+ep 602 | env steps  623244 | train return   26.3 | imag return 140821725184.00 | image 1.38 | 235 min
+ep 603 | env steps  624246 | train return   25.3 | imag return 133351497728.00 | image 1.36 | 235 min
+ep 604 | env steps  625248 | train return   25.0 | imag return 138325426176.00 | image 1.49 | 236 min
+ep 605 | env steps  626250 | train return   29.8 | imag return 137694003200.00 | image 2.30 | 236 min | EVAL return   22.8
+ep 606 | env steps  627252 | train return   25.4 | imag return 137951379456.00 | image 2.15 | 237 min
+ep 607 | env steps  628254 | train return   27.8 | imag return 142196572160.00 | image 1.45 | 237 min
+ep 608 | env steps  629256 | train return   25.2 | imag return 138682908672.00 | image 1.47 | 237 min
+ep 609 | env steps  630258 | train return   27.2 | imag return 144472948736.00 | image 1.58 | 238 min
+ep 610 | env steps  631260 | train return   24.5 | imag return 142952300544.00 | image 1.35 | 238 min | EVAL return   23.1
+ep 611 | env steps  632262 | train return   24.9 | imag return 133827616768.00 | image 1.50 | 238 min
+ep 612 | env steps  633264 | train return   24.6 | imag return 135601250304.00 | image 1.47 | 239 min
+ep 613 | env steps  634266 | train return   24.9 | imag return 143347630080.00 | image 1.44 | 239 min
+ep 614 | env steps  635268 | train return   24.6 | imag return 138028580864.00 | image 2.10 | 240 min
+ep 615 | env steps  636270 | train return   25.2 | imag return 138926620672.00 | image 1.72 | 240 min | EVAL return   33.7
+ep 616 | env steps  637272 | train return   23.9 | imag return 142192115712.00 | image 1.68 | 240 min
+ep 617 | env steps  638274 | train return   28.1 | imag return 142170996736.00 | image 1.22 | 241 min
+ep 618 | env steps  639276 | train return   25.6 | imag return 142055669760.00 | image 1.21 | 241 min
+ep 619 | env steps  640278 | train return   25.2 | imag return 145177067520.00 | image 1.38 | 242 min
+ep 620 | env steps  641280 | train return   25.6 | imag return 140701712384.00 | image 1.02 | 242 min | EVAL return   25.9
+ep 621 | env steps  642282 | train return   24.5 | imag return 135563419648.00 | image 1.61 | 242 min
+ep 622 | env steps  643284 | train return   24.8 | imag return 140740247552.00 | image 1.55 | 243 min
+ep 623 | env steps  644286 | train return   26.0 | imag return 143660269568.00 | image 1.34 | 243 min
+ep 624 | env steps  645288 | train return   24.6 | imag return 142214004736.00 | image 1.38 | 244 min
+ep 625 | env steps  646290 | train return   23.3 | imag return 140012371968.00 | image 1.79 | 244 min | EVAL return   23.1
+ep 626 | env steps  647292 | train return   24.4 | imag return 138975625216.00 | image 2.27 | 244 min
+ep 627 | env steps  648294 | train return   24.6 | imag return 143629926400.00 | image 1.13 | 245 min
+ep 628 | env steps  649296 | train return   24.7 | imag return 139789697024.00 | image 1.65 | 245 min
+ep 629 | env steps  650298 | train return   25.3 | imag return 141797195776.00 | image 1.86 | 245 min
+ep 630 | env steps  651300 | train return   26.2 | imag return 142981955584.00 | image 1.62 | 246 min | EVAL return   26.1
+ep 631 | env steps  652302 | train return   28.6 | imag return 133381152768.00 | image 1.54 | 246 min
+ep 632 | env steps  653304 | train return   24.8 | imag return 140376817664.00 | image 1.33 | 247 min
+ep 633 | env steps  654306 | train return   24.5 | imag return 140630261760.00 | image 1.45 | 247 min
+ep 634 | env steps  655308 | train return   25.2 | imag return 141793951744.00 | image 1.38 | 247 min
+ep 635 | env steps  656310 | train return   24.5 | imag return 142186119168.00 | image 1.76 | 248 min | EVAL return   22.8
+ep 636 | env steps  657312 | train return   26.3 | imag return 142319435776.00 | image 1.04 | 248 min
+ep 637 | env steps  658314 | train return   29.0 | imag return 143480766464.00 | image 1.34 | 249 min
+ep 638 | env steps  659316 | train return   25.4 | imag return 141894647808.00 | image 1.68 | 249 min
+ep 639 | env steps  660318 | train return   24.9 | imag return 137611821056.00 | image 1.59 | 249 min
+ep 640 | env steps  661320 | train return   24.8 | imag return 137609969664.00 | image 2.03 | 250 min | EVAL return   15.1
+ep 641 | env steps  662322 | train return   56.2 | imag return 142464024576.00 | image 1.87 | 250 min
+ep 642 | env steps  663324 | train return   27.7 | imag return 141425295360.00 | image 1.17 | 251 min
+ep 643 | env steps  664326 | train return   25.5 | imag return 148663779328.00 | image 1.73 | 251 min
+ep 644 | env steps  665328 | train return   24.4 | imag return 138835116032.00 | image 1.26 | 251 min
+ep 645 | env steps  666330 | train return   24.5 | imag return 136337268736.00 | image 1.47 | 252 min | EVAL return   22.7
+ep 646 | env steps  667332 | train return   24.1 | imag return 135540121600.00 | image 1.91 | 252 min
+ep 647 | env steps  668334 | train return   25.1 | imag return 140954009600.00 | image 1.59 | 253 min
+ep 648 | env steps  669336 | train return   25.2 | imag return 140290899968.00 | image 1.70 | 253 min
+ep 649 | env steps  670338 | train return   27.9 | imag return 145786355712.00 | image 1.75 | 253 min
+ep 650 | env steps  671340 | train return   26.0 | imag return 143066054656.00 | image 1.65 | 254 min | EVAL return   22.9
+ep 651 | env steps  672342 | train return   25.1 | imag return 137039413248.00 | image 1.83 | 254 min
+ep 652 | env steps  673344 | train return   30.0 | imag return 144744644608.00 | image 1.56 | 254 min
+ep 653 | env steps  674346 | train return   36.6 | imag return 140444467200.00 | image 1.33 | 255 min
+ep 654 | env steps  675348 | train return   25.2 | imag return 129599692800.00 | image 1.21 | 255 min
+ep 655 | env steps  676350 | train return   24.8 | imag return 145959993344.00 | image 1.62 | 256 min | EVAL return   26.9
+ep 656 | env steps  677352 | train return   24.9 | imag return 136474730496.00 | image 1.38 | 256 min
+ep 657 | env steps  678354 | train return   24.4 | imag return 143361884160.00 | image 1.86 | 256 min
+ep 658 | env steps  679356 | train return   25.8 | imag return 138055811072.00 | image 1.77 | 257 min
+ep 659 | env steps  680358 | train return   27.1 | imag return 134949093376.00 | image 2.93 | 257 min
+ep 660 | env steps  681360 | train return   26.1 | imag return 139356422144.00 | image 1.71 | 258 min | EVAL return   22.6
+ep 661 | env steps  682362 | train return   24.5 | imag return 144024616960.00 | image 1.79 | 258 min
+ep 662 | env steps  683364 | train return   25.1 | imag return 130029920256.00 | image 2.02 | 258 min
+ep 663 | env steps  684366 | train return   25.1 | imag return 142577713152.00 | image 1.34 | 259 min
+ep 664 | env steps  685368 | train return   56.4 | imag return 144646307840.00 | image 1.24 | 259 min
+ep 665 | env steps  686370 | train return   24.5 | imag return 144054009856.00 | image 1.56 | 260 min | EVAL return   22.9
+ep 666 | env steps  687372 | train return   24.4 | imag return 137232736256.00 | image 1.98 | 260 min
+ep 667 | env steps  688374 | train return   24.2 | imag return 142646640640.00 | image 1.54 | 260 min
+ep 668 | env steps  689376 | train return   24.7 | imag return 133943386112.00 | image 2.20 | 261 min
+ep 669 | env steps  690378 | train return   25.9 | imag return 143209201664.00 | image 1.49 | 261 min
+ep 670 | env steps  691380 | train return   25.0 | imag return 144758210560.00 | image 1.28 | 261 min | EVAL return   22.3
+ep 671 | env steps  692382 | train return   25.3 | imag return 138404560896.00 | image 1.83 | 262 min
+ep 672 | env steps  693384 | train return   28.0 | imag return 143701868544.00 | image 1.53 | 262 min
+ep 673 | env steps  694386 | train return   24.1 | imag return 139290034176.00 | image 1.86 | 263 min
+ep 674 | env steps  695388 | train return   25.8 | imag return 147584172032.00 | image 1.24 | 263 min
+ep 675 | env steps  696390 | train return   26.4 | imag return 141853163520.00 | image 1.64 | 263 min | EVAL return   30.9
+ep 676 | env steps  697392 | train return   25.4 | imag return 136012824576.00 | image 1.42 | 264 min
+ep 677 | env steps  698394 | train return   24.9 | imag return 145934532608.00 | image 1.32 | 264 min
+ep 678 | env steps  699396 | train return   25.1 | imag return 146982469632.00 | image 1.20 | 265 min
+ep 679 | env steps  700398 | train return   25.6 | imag return 135125319680.00 | image 1.19 | 265 min
+ep 680 | env steps  701400 | train return   24.1 | imag return 137222307840.00 | image 1.59 | 265 min | EVAL return   23.7
+ep 681 | env steps  702402 | train return   25.0 | imag return 143900426240.00 | image 1.21 | 266 min
+ep 682 | env steps  703404 | train return   24.3 | imag return 131842285568.00 | image 2.21 | 266 min
+ep 683 | env steps  704406 | train return   29.8 | imag return 143431204864.00 | image 1.30 | 267 min
+ep 684 | env steps  705408 | train return   25.4 | imag return 139087200256.00 | image 1.61 | 267 min
+ep 685 | env steps  706410 | train return   26.9 | imag return 146034868224.00 | image 1.47 | 267 min | EVAL return   32.6
+ep 686 | env steps  707412 | train return   55.3 | imag return 130514370560.00 | image 1.58 | 268 min
+ep 687 | env steps  708414 | train return   25.0 | imag return 140800917504.00 | image 1.02 | 268 min
+ep 688 | env steps  709416 | train return   25.2 | imag return 144398237696.00 | image 1.56 | 268 min
+ep 689 | env steps  710418 | train return   55.3 | imag return 146848743424.00 | image 1.18 | 269 min
+ep 690 | env steps  711420 | train return   25.1 | imag return 133308416000.00 | image 1.69 | 269 min | EVAL return   22.7
+ep 691 | env steps  712422 | train return   25.2 | imag return 144667869184.00 | image 1.48 | 270 min
+ep 692 | env steps  713424 | train return   27.7 | imag return 137552297984.00 | image 1.37 | 270 min
+ep 693 | env steps  714426 | train return   25.9 | imag return 139423776768.00 | image 1.61 | 270 min
+ep 694 | env steps  715428 | train return   26.8 | imag return 142343733248.00 | image 1.14 | 271 min
+ep 695 | env steps  716430 | train return   25.9 | imag return 142722334720.00 | image 1.13 | 271 min | EVAL return   21.7
+ep 696 | env steps  717432 | train return   29.6 | imag return 141215711232.00 | image 1.54 | 272 min
+ep 697 | env steps  718434 | train return   25.2 | imag return 140018810880.00 | image 1.46 | 272 min
+ep 698 | env steps  719436 | train return   25.1 | imag return 144477569024.00 | image 2.25 | 272 min
+ep 699 | env steps  720438 | train return   26.2 | imag return 145087987712.00 | image 1.18 | 273 min
+ep 700 | env steps  721440 | train return   28.0 | imag return 141779599360.00 | image 1.50 | 273 min | EVAL return   23.7
+ep 701 | env steps  722442 | train return   24.8 | imag return 148532920320.00 | image 1.34 | 274 min
+ep 702 | env steps  723444 | train return   29.1 | imag return 144448897024.00 | image 1.94 | 274 min
+ep 703 | env steps  724446 | train return   24.5 | imag return 146273157120.00 | image 1.55 | 274 min
+ep 704 | env steps  725448 | train return   26.7 | imag return 140508872704.00 | image 1.57 | 275 min
+ep 705 | env steps  726450 | train return   25.3 | imag return 145223254016.00 | image 1.10 | 275 min | EVAL return   22.7
+ep 706 | env steps  727452 | train return   24.9 | imag return 136085200896.00 | image 1.54 | 276 min
+ep 707 | env steps  728454 | train return   25.3 | imag return 144912629760.00 | image 1.41 | 276 min
+ep 708 | env steps  729456 | train return   24.5 | imag return 147023069184.00 | image 1.43 | 276 min
+ep 709 | env steps  730458 | train return   55.7 | imag return 144877518848.00 | image 1.37 | 277 min
+ep 710 | env steps  731460 | train return   24.9 | imag return 136641921024.00 | image 1.66 | 277 min | EVAL return   23.5
+ep 711 | env steps  732462 | train return   25.0 | imag return 137916956672.00 | image 1.83 | 277 min
+ep 712 | env steps  733464 | train return   27.0 | imag return 132842864640.00 | image 1.59 | 278 min
+ep 713 | env steps  734466 | train return   27.8 | imag return 137404293120.00 | image 1.24 | 278 min
+ep 714 | env steps  735468 | train return   24.6 | imag return 143988064256.00 | image 1.25 | 279 min
+ep 715 | env steps  736470 | train return   31.3 | imag return 144362618880.00 | image 1.66 | 279 min | EVAL return   22.6
+ep 716 | env steps  737472 | train return   25.1 | imag return 142856749056.00 | image 1.28 | 279 min
+ep 717 | env steps  738474 | train return   24.3 | imag return 144915218432.00 | image 1.56 | 280 min
+ep 718 | env steps  739476 | train return   25.4 | imag return 144182673408.00 | image 1.21 | 280 min
+ep 719 | env steps  740478 | train return   26.2 | imag return 145428381696.00 | image 1.07 | 281 min
+ep 720 | env steps  741480 | train return   33.1 | imag return 138294198272.00 | image 1.60 | 281 min | EVAL return   25.0
+ep 721 | env steps  742482 | train return   24.5 | imag return 143963750400.00 | image 1.56 | 281 min
+ep 722 | env steps  743484 | train return   25.3 | imag return 143126921216.00 | image 1.20 | 282 min
+ep 723 | env steps  744486 | train return   24.9 | imag return 143487942656.00 | image 1.37 | 282 min
+ep 724 | env steps  745488 | train return   35.6 | imag return 138450288640.00 | image 2.15 | 282 min
+ep 725 | env steps  746490 | train return   24.6 | imag return 141566771200.00 | image 1.66 | 283 min | EVAL return   22.8
+ep 726 | env steps  747492 | train return   24.9 | imag return 142238629888.00 | image 1.65 | 283 min
+ep 727 | env steps  748494 | train return   24.8 | imag return 142439972864.00 | image 1.68 | 284 min
+ep 728 | env steps  749496 | train return   25.4 | imag return 141502070784.00 | image 1.55 | 284 min
+ep 729 | env steps  750498 | train return   27.2 | imag return 140840943616.00 | image 1.82 | 284 min
+ep 730 | env steps  751500 | train return   25.0 | imag return 144111763456.00 | image 1.38 | 285 min | EVAL return   29.0
+ep 731 | env steps  752502 | train return   62.8 | imag return 141526515712.00 | image 1.31 | 285 min
+ep 732 | env steps  753504 | train return   32.0 | imag return 141817741312.00 | image 1.57 | 286 min
+ep 733 | env steps  754506 | train return   25.9 | imag return 143740551168.00 | image 1.66 | 286 min
+ep 734 | env steps  755508 | train return   24.4 | imag return 139780505600.00 | image 1.59 | 286 min
+ep 735 | env steps  756510 | train return   26.7 | imag return 141890404352.00 | image 1.10 | 287 min | EVAL return   22.4
+ep 736 | env steps  757512 | train return   24.8 | imag return 139518230528.00 | image 1.94 | 287 min
+ep 737 | env steps  758514 | train return   25.8 | imag return 139320033280.00 | image 1.70 | 288 min
+ep 738 | env steps  759516 | train return   24.7 | imag return 138788847616.00 | image 1.18 | 288 min
+ep 739 | env steps  760518 | train return   28.4 | imag return 145543593984.00 | image 1.08 | 288 min
+ep 740 | env steps  761520 | train return   25.0 | imag return 141937852416.00 | image 1.18 | 289 min | EVAL return   24.5
+ep 741 | env steps  762522 | train return   24.9 | imag return 135749287936.00 | image 1.72 | 289 min
+ep 742 | env steps  763524 | train return   25.1 | imag return 145961435136.00 | image 1.38 | 290 min
+ep 743 | env steps  764526 | train return   25.0 | imag return 140964397056.00 | image 1.19 | 290 min
+ep 744 | env steps  765528 | train return   24.4 | imag return 134850437120.00 | image 1.67 | 290 min
+ep 745 | env steps  766530 | train return   25.0 | imag return 137868689408.00 | image 1.41 | 291 min | EVAL return   23.4
+ep 746 | env steps  767532 | train return   24.3 | imag return 143049211904.00 | image 1.49 | 291 min
+ep 747 | env steps  768534 | train return   25.2 | imag return 146829295616.00 | image 1.44 | 291 min
+ep 748 | env steps  769536 | train return   24.5 | imag return 142882570240.00 | image 1.23 | 292 min
+ep 749 | env steps  770538 | train return   24.7 | imag return 140214075392.00 | image 1.04 | 292 min
+ep 750 | env steps  771540 | train return   25.1 | imag return 142600978432.00 | image 1.19 | 293 min | EVAL return   22.9
+ep 751 | env steps  772542 | train return   24.7 | imag return 143380398080.00 | image 1.63 | 293 min
+ep 752 | env steps  773544 | train return   27.6 | imag return 141583843328.00 | image 1.30 | 293 min
+ep 753 | env steps  774546 | train return   25.2 | imag return 136416272384.00 | image 1.07 | 294 min
+ep 754 | env steps  775548 | train return   27.0 | imag return 145430642688.00 | image 1.31 | 294 min
+ep 755 | env steps  776550 | train return   27.2 | imag return 147889864704.00 | image 1.05 | 295 min | EVAL return   22.9
+ep 756 | env steps  777552 | train return   28.5 | imag return 139810062336.00 | image 1.08 | 295 min
+ep 757 | env steps  778554 | train return   25.3 | imag return 146014191616.00 | image 1.21 | 295 min
+ep 758 | env steps  779556 | train return   25.2 | imag return 140567986176.00 | image 1.74 | 296 min
+ep 759 | env steps  780558 | train return   25.3 | imag return 143165177856.00 | image 1.07 | 296 min
+ep 760 | env steps  781560 | train return   41.7 | imag return 147952467968.00 | image 1.05 | 296 min | EVAL return   22.3
+ep 761 | env steps  782562 | train return   25.6 | imag return 143571386368.00 | image 1.41 | 297 min
+ep 762 | env steps  783564 | train return   28.8 | imag return 144643014656.00 | image 1.47 | 297 min
+ep 763 | env steps  784566 | train return   24.6 | imag return 143234088960.00 | image 1.43 | 298 min
+ep 764 | env steps  785568 | train return   26.8 | imag return 134555156480.00 | image 1.60 | 298 min
+ep 765 | env steps  786570 | train return   26.5 | imag return 146694242304.00 | image 1.49 | 298 min | EVAL return   26.3
+ep 766 | env steps  787572 | train return   30.3 | imag return 138652368896.00 | image 2.01 | 299 min
+ep 767 | env steps  788574 | train return   24.6 | imag return 147493732352.00 | image 1.28 | 299 min
+ep 768 | env steps  789576 | train return   27.5 | imag return 145431543808.00 | image 1.63 | 300 min
+ep 769 | env steps  790578 | train return   26.4 | imag return 145830838272.00 | image 0.98 | 300 min
+ep 770 | env steps  791580 | train return   30.0 | imag return 144174268416.00 | image 1.44 | 300 min | EVAL return   22.6
+ep 771 | env steps  792582 | train return   28.6 | imag return 139069489152.00 | image 1.83 | 301 min
+ep 772 | env steps  793584 | train return   24.3 | imag return 140578062336.00 | image 1.42 | 301 min
+ep 773 | env steps  794586 | train return   25.5 | imag return 137066332160.00 | image 1.48 | 302 min
+ep 774 | env steps  795588 | train return   25.1 | imag return 142213349376.00 | image 1.39 | 302 min
+ep 775 | env steps  796590 | train return   25.6 | imag return 142327250944.00 | image 1.28 | 302 min | EVAL return   22.7
+ep 776 | env steps  797592 | train return   25.6 | imag return 139570675712.00 | image 1.63 | 303 min
+ep 777 | env steps  798594 | train return   25.1 | imag return 144345169920.00 | image 1.70 | 303 min
+ep 778 | env steps  799596 | train return   25.1 | imag return 146661261312.00 | image 1.61 | 304 min
+ep 779 | env steps  800598 | train return   25.2 | imag return 148449738752.00 | image 1.18 | 304 min
+ep 780 | env steps  801600 | train return   27.9 | imag return 139791450112.00 | image 1.63 | 304 min | EVAL return   22.4
+ep 781 | env steps  802602 | train return   34.1 | imag return 139951996928.00 | image 1.17 | 305 min
+ep 782 | env steps  803604 | train return   25.5 | imag return 149154791424.00 | image 1.29 | 305 min
+ep 783 | env steps  804606 | train return   28.7 | imag return 137345556480.00 | image 1.00 | 305 min
+ep 784 | env steps  805608 | train return   27.6 | imag return 147893452800.00 | image 1.31 | 306 min
+ep 785 | env steps  806610 | train return   27.8 | imag return 147083411456.00 | image 1.12 | 306 min | EVAL return   23.6
+ep 786 | env steps  807612 | train return   29.4 | imag return 144543891456.00 | image 1.55 | 307 min
+ep 787 | env steps  808614 | train return   25.9 | imag return 144147791872.00 | image 1.41 | 307 min
+ep 788 | env steps  809616 | train return   25.4 | imag return 149610708992.00 | image 0.93 | 307 min
+ep 789 | env steps  810618 | train return   24.4 | imag return 143400353792.00 | image 1.65 | 308 min
+ep 790 | env steps  811620 | train return   26.4 | imag return 146477842432.00 | image 1.19 | 308 min | EVAL return   27.0
+ep 791 | env steps  812622 | train return   24.9 | imag return 143814590464.00 | image 1.14 | 309 min
+ep 792 | env steps  813624 | train return   26.0 | imag return 141733707776.00 | image 1.53 | 309 min
+ep 793 | env steps  814626 | train return   25.9 | imag return 145274617856.00 | image 1.33 | 309 min
+ep 794 | env steps  815628 | train return   24.9 | imag return 143732768768.00 | image 1.52 | 310 min
+ep 795 | env steps  816630 | train return   25.5 | imag return 135057399808.00 | image 1.77 | 310 min | EVAL return   22.8
+ep 796 | env steps  817632 | train return   25.0 | imag return 137523920896.00 | image 1.59 | 311 min
+ep 797 | env steps  818634 | train return   24.9 | imag return 149276016640.00 | image 1.54 | 311 min
+ep 798 | env steps  819636 | train return   27.4 | imag return 142628306944.00 | image 1.17 | 311 min
+ep 799 | env steps  820638 | train return   25.0 | imag return 146149834752.00 | image 1.57 | 312 min
+ep 800 | env steps  821640 | train return   26.5 | imag return 138415095808.00 | image 1.51 | 312 min | EVAL return   23.7
+ep 801 | env steps  822642 | train return   25.6 | imag return 143416705024.00 | image 1.45 | 312 min
+ep 802 | env steps  823644 | train return   28.5 | imag return 144257548288.00 | image 2.25 | 313 min
+ep 803 | env steps  824646 | train return   25.6 | imag return 140980977664.00 | image 1.59 | 313 min
+ep 804 | env steps  825648 | train return   26.5 | imag return 145906106368.00 | image 1.13 | 314 min
+ep 805 | env steps  826650 | train return   30.9 | imag return 142041432064.00 | image 1.72 | 314 min | EVAL return   22.4
+ep 806 | env steps  827652 | train return   25.5 | imag return 144216571904.00 | image 1.37 | 314 min
+ep 807 | env steps  828654 | train return   24.7 | imag return 139503140864.00 | image 1.15 | 315 min
+ep 808 | env steps  829656 | train return   25.9 | imag return 138603773952.00 | image 1.35 | 315 min
+ep 809 | env steps  830658 | train return   25.5 | imag return 139468980224.00 | image 1.63 | 316 min
+ep 810 | env steps  831660 | train return   24.4 | imag return 140416499712.00 | image 1.23 | 316 min | EVAL return   23.0
+ep 811 | env steps  832662 | train return   25.0 | imag return 146385338368.00 | image 1.26 | 316 min
+ep 812 | env steps  833664 | train return   24.6 | imag return 142140342272.00 | image 1.61 | 317 min
+ep 813 | env steps  834666 | train return   25.6 | imag return 141941456896.00 | image 2.19 | 317 min
+ep 814 | env steps  835668 | train return   26.0 | imag return 133656207360.00 | image 1.30 | 317 min
+ep 815 | env steps  836670 | train return   27.4 | imag return 139048173568.00 | image 1.34 | 318 min | EVAL return   23.3
+ep 816 | env steps  837672 | train return   25.5 | imag return 143507701760.00 | image 1.63 | 318 min
+ep 817 | env steps  838674 | train return   24.7 | imag return 146439520256.00 | image 1.28 | 319 min
+ep 818 | env steps  839676 | train return   28.5 | imag return 146828492800.00 | image 1.22 | 319 min
+ep 819 | env steps  840678 | train return   24.9 | imag return 143708913664.00 | image 1.42 | 319 min
+ep 820 | env steps  841680 | train return   25.7 | imag return 135794737152.00 | image 1.66 | 320 min | EVAL return   23.4
+ep 821 | env steps  842682 | train return   24.6 | imag return 141567787008.00 | image 1.53 | 320 min
+ep 822 | env steps  843684 | train return   24.9 | imag return 142626406400.00 | image 1.30 | 321 min
+ep 823 | env steps  844686 | train return   25.0 | imag return 141281361920.00 | image 1.25 | 321 min
+ep 824 | env steps  845688 | train return   27.0 | imag return 145578639360.00 | image 1.09 | 321 min
+ep 825 | env steps  846690 | train return   25.7 | imag return 144184377344.00 | image 1.76 | 322 min | EVAL return   24.4
+ep 826 | env steps  847692 | train return   30.8 | imag return 148283179008.00 | image 1.66 | 322 min
+ep 827 | env steps  848694 | train return   25.0 | imag return 143636299776.00 | image 1.69 | 323 min
+ep 828 | env steps  849696 | train return   24.7 | imag return 145354407936.00 | image 1.42 | 323 min
+ep 829 | env steps  850698 | train return   26.8 | imag return 145410637824.00 | image 1.35 | 323 min
+ep 830 | env steps  851700 | train return   25.0 | imag return 147841712128.00 | image 0.99 | 324 min | EVAL return   24.0
+ep 831 | env steps  852702 | train return   24.0 | imag return 143630336000.00 | image 1.72 | 324 min
+ep 832 | env steps  853704 | train return   25.6 | imag return 142677803008.00 | image 1.29 | 325 min
+ep 833 | env steps  854706 | train return   24.5 | imag return 142939848704.00 | image 1.25 | 325 min
+ep 834 | env steps  855708 | train return   25.3 | imag return 141728284672.00 | image 1.73 | 325 min
+ep 835 | env steps  856710 | train return   24.7 | imag return 137366323200.00 | image 1.90 | 326 min | EVAL return   23.0
+ep 836 | env steps  857712 | train return   24.9 | imag return 141634813952.00 | image 1.68 | 326 min
+ep 837 | env steps  858714 | train return   23.8 | imag return 142483374080.00 | image 1.96 | 326 min
+ep 838 | env steps  859716 | train return   36.1 | imag return 136692678656.00 | image 1.48 | 327 min
+ep 839 | env steps  860718 | train return   24.4 | imag return 147880280064.00 | image 1.21 | 327 min
+ep 840 | env steps  861720 | train return   25.5 | imag return 147555041280.00 | image 1.25 | 328 min | EVAL return   22.3
+ep 841 | env steps  862722 | train return   25.2 | imag return 145505648640.00 | image 1.13 | 328 min
+ep 842 | env steps  863724 | train return   25.6 | imag return 141133807616.00 | image 1.96 | 328 min
+ep 843 | env steps  864726 | train return   27.3 | imag return 137597566976.00 | image 1.15 | 329 min
+ep 844 | env steps  865728 | train return   26.2 | imag return 150041346048.00 | image 1.20 | 329 min
+ep 845 | env steps  866730 | train return   24.6 | imag return 146027823104.00 | image 1.85 | 330 min | EVAL return   23.2
+ep 846 | env steps  867732 | train return   24.9 | imag return 139920130048.00 | image 1.05 | 330 min
+ep 847 | env steps  868734 | train return   26.6 | imag return 147237011456.00 | image 1.05 | 330 min
+ep 848 | env steps  869736 | train return   25.0 | imag return 146163417088.00 | image 1.20 | 331 min
+ep 849 | env steps  870738 | train return   29.8 | imag return 147678789632.00 | image 1.22 | 331 min
+ep 850 | env steps  871740 | train return   40.7 | imag return 146201149440.00 | image 1.06 | 332 min | EVAL return   23.3
+ep 851 | env steps  872742 | train return   24.2 | imag return 147886850048.00 | image 1.10 | 332 min
+ep 852 | env steps  873744 | train return   25.5 | imag return 141543112704.00 | image 1.20 | 332 min
+ep 853 | env steps  874746 | train return   24.3 | imag return 144936763392.00 | image 1.41 | 333 min
+ep 854 | env steps  875748 | train return   26.0 | imag return 145972559872.00 | image 1.32 | 333 min
+ep 855 | env steps  876750 | train return   27.6 | imag return 142350598144.00 | image 1.24 | 333 min | EVAL return   23.4
+ep 856 | env steps  877752 | train return   26.2 | imag return 141719060480.00 | image 1.43 | 334 min
+ep 857 | env steps  878754 | train return   26.4 | imag return 137496592384.00 | image 1.26 | 334 min
+ep 858 | env steps  879756 | train return   24.3 | imag return 138968219648.00 | image 1.42 | 335 min
+ep 859 | env steps  880758 | train return   28.3 | imag return 148109672448.00 | image 1.07 | 335 min
+ep 860 | env steps  881760 | train return   31.3 | imag return 140872548352.00 | image 1.68 | 335 min | EVAL return   23.0
+ep 861 | env steps  882762 | train return   25.6 | imag return 149530918912.00 | image 1.26 | 336 min
+ep 862 | env steps  883764 | train return   25.0 | imag return 146273517568.00 | image 1.37 | 336 min
+ep 863 | env steps  884766 | train return   25.0 | imag return 133132664832.00 | image 1.85 | 337 min
+ep 864 | env steps  885768 | train return   25.4 | imag return 134197649408.00 | image 1.51 | 337 min
+ep 865 | env steps  886770 | train return   27.1 | imag return 148221526016.00 | image 1.32 | 337 min | EVAL return   22.5
+ep 866 | env steps  887772 | train return   29.4 | imag return 143432581120.00 | image 1.28 | 338 min
+ep 867 | env steps  888774 | train return   25.4 | imag return 140627968000.00 | image 1.31 | 338 min
+ep 868 | env steps  889776 | train return   24.6 | imag return 142934491136.00 | image 1.36 | 339 min
+ep 869 | env steps  890778 | train return   24.7 | imag return 142377648128.00 | image 1.93 | 339 min
+ep 870 | env steps  891780 | train return   24.6 | imag return 145215864832.00 | image 1.19 | 339 min | EVAL return   22.5
+ep 871 | env steps  892782 | train return   25.1 | imag return 140667092992.00 | image 1.40 | 340 min
+ep 872 | env steps  893784 | train return   28.8 | imag return 149813542912.00 | image 1.52 | 340 min
+ep 873 | env steps  894786 | train return   24.9 | imag return 142664040448.00 | image 1.17 | 340 min
+ep 874 | env steps  895788 | train return   25.8 | imag return 144205086720.00 | image 1.14 | 341 min
+ep 875 | env steps  896790 | train return   40.9 | imag return 139075993600.00 | image 1.61 | 341 min | EVAL return   23.1
+ep 876 | env steps  897792 | train return   25.7 | imag return 140304596992.00 | image 1.14 | 342 min
+ep 877 | env steps  898794 | train return   24.4 | imag return 148646559744.00 | image 1.28 | 342 min
+ep 878 | env steps  899796 | train return   29.7 | imag return 142793506816.00 | image 1.54 | 342 min
+ep 879 | env steps  900798 | train return   25.1 | imag return 147441008640.00 | image 1.17 | 343 min
+ep 880 | env steps  901800 | train return   26.9 | imag return 136553463808.00 | image 1.60 | 343 min | EVAL return   23.1
+ep 881 | env steps  902802 | train return   35.4 | imag return 143958294528.00 | image 1.45 | 344 min
+ep 882 | env steps  903804 | train return   25.2 | imag return 146395414528.00 | image 1.37 | 344 min
+ep 883 | env steps  904806 | train return   24.7 | imag return 140117164032.00 | image 1.56 | 344 min
+ep 884 | env steps  905808 | train return   24.9 | imag return 139738300416.00 | image 1.34 | 345 min
+ep 885 | env steps  906810 | train return   24.3 | imag return 143700983808.00 | image 1.04 | 345 min | EVAL return   22.4
+ep 886 | env steps  907812 | train return   25.3 | imag return 146888130560.00 | image 1.24 | 346 min
+ep 887 | env steps  908814 | train return   32.4 | imag return 145535860736.00 | image 1.18 | 346 min
+ep 888 | env steps  909816 | train return   24.4 | imag return 138673766400.00 | image 1.26 | 346 min
+ep 889 | env steps  910818 | train return   25.4 | imag return 145498439680.00 | image 1.27 | 347 min
+ep 890 | env steps  911820 | train return   25.5 | imag return 136071602176.00 | image 1.47 | 347 min | EVAL return   27.7
+ep 891 | env steps  912822 | train return   25.2 | imag return 138197417984.00 | image 1.50 | 347 min
+ep 892 | env steps  913824 | train return   58.4 | imag return 135512956928.00 | image 1.96 | 348 min
+ep 893 | env steps  914826 | train return   24.0 | imag return 143421554688.00 | image 1.66 | 348 min
+ep 894 | env steps  915828 | train return   31.7 | imag return 142348648448.00 | image 1.49 | 349 min
+ep 895 | env steps  916830 | train return   24.9 | imag return 148447576064.00 | image 1.18 | 349 min | EVAL return   23.6
+ep 896 | env steps  917832 | train return   24.0 | imag return 141256933376.00 | image 1.20 | 349 min
+ep 897 | env steps  918834 | train return   24.5 | imag return 146879971328.00 | image 1.09 | 350 min
+ep 898 | env steps  919836 | train return   23.6 | imag return 142923350016.00 | image 1.43 | 350 min
+ep 899 | env steps  920838 | train return   25.3 | imag return 144185294848.00 | image 1.14 | 351 min
+ep 900 | env steps  921840 | train return   25.0 | imag return 141957775360.00 | image 1.64 | 351 min | EVAL return   22.9
+ep 901 | env steps  922842 | train return   38.4 | imag return 149409857536.00 | image 1.61 | 351 min
+ep 902 | env steps  923844 | train return   24.5 | imag return 144747675648.00 | image 1.33 | 352 min
+ep 903 | env steps  924846 | train return   35.8 | imag return 146380898304.00 | image 1.54 | 352 min
+ep 904 | env steps  925848 | train return   25.3 | imag return 142686175232.00 | image 0.85 | 352 min
+ep 905 | env steps  926850 | train return   28.4 | imag return 143206662144.00 | image 1.93 | 353 min | EVAL return   23.7
+ep 906 | env steps  927852 | train return   24.8 | imag return 142270742528.00 | image 1.41 | 353 min
+ep 907 | env steps  928854 | train return   25.4 | imag return 142833057792.00 | image 1.35 | 354 min
+ep 908 | env steps  929856 | train return   24.5 | imag return 144574136320.00 | image 1.31 | 354 min
+ep 909 | env steps  930858 | train return   26.2 | imag return 137697361920.00 | image 1.18 | 354 min
+ep 910 | env steps  931860 | train return   29.6 | imag return 141416333312.00 | image 1.47 | 355 min | EVAL return   23.7
+ep 911 | env steps  932862 | train return   25.1 | imag return 145693589504.00 | image 1.43 | 355 min
+ep 912 | env steps  933864 | train return   26.4 | imag return 141637451776.00 | image 1.37 | 356 min
+ep 913 | env steps  934866 | train return   24.9 | imag return 136608112640.00 | image 1.03 | 356 min
+ep 914 | env steps  935868 | train return   26.4 | imag return 142944026624.00 | image 1.52 | 356 min
+ep 915 | env steps  936870 | train return   26.3 | imag return 145002233856.00 | image 1.56 | 357 min | EVAL return   24.1
+ep 916 | env steps  937872 | train return   25.4 | imag return 146662391808.00 | image 1.44 | 357 min
+ep 917 | env steps  938874 | train return   26.0 | imag return 143364571136.00 | image 1.36 | 358 min
+ep 918 | env steps  939876 | train return   24.3 | imag return 142558724096.00 | image 1.15 | 358 min
+ep 919 | env steps  940878 | train return   25.9 | imag return 143356100608.00 | image 1.50 | 358 min
+ep 920 | env steps  941880 | train return   25.8 | imag return 140453232640.00 | image 1.82 | 359 min | EVAL return   23.8
+ep 921 | env steps  942882 | train return   30.1 | imag return 146738872320.00 | image 1.35 | 359 min
+ep 922 | env steps  943884 | train return   28.1 | imag return 149506310144.00 | image 1.32 | 359 min
+ep 923 | env steps  944886 | train return   24.2 | imag return 145416847360.00 | image 1.19 | 360 min
+ep 924 | env steps  945888 | train return   25.5 | imag return 139428478976.00 | image 1.39 | 360 min
+ep 925 | env steps  946890 | train return   25.0 | imag return 147390775296.00 | image 1.42 | 361 min | EVAL return   23.0
+ep 926 | env steps  947892 | train return   24.9 | imag return 145051287552.00 | image 1.62 | 361 min
+ep 927 | env steps  948894 | train return   24.5 | imag return 144838918144.00 | image 1.44 | 361 min
+ep 928 | env steps  949896 | train return   25.7 | imag return 133987983360.00 | image 1.71 | 362 min
+ep 929 | env steps  950898 | train return   25.6 | imag return 141811662848.00 | image 1.29 | 362 min
+ep 930 | env steps  951900 | train return   27.4 | imag return 146201821184.00 | image 1.24 | 363 min | EVAL return   23.4
+ep 931 | env steps  952902 | train return   24.8 | imag return 144933240832.00 | image 1.09 | 363 min
+ep 932 | env steps  953904 | train return   27.0 | imag return 138616389632.00 | image 1.54 | 363 min
+ep 933 | env steps  954906 | train return   28.1 | imag return 138461691904.00 | image 1.55 | 364 min
+ep 934 | env steps  955908 | train return   26.6 | imag return 144119742464.00 | image 1.53 | 364 min
+ep 935 | env steps  956910 | train return   24.9 | imag return 142419935232.00 | image 1.33 | 365 min | EVAL return   24.0
+ep 936 | env steps  957912 | train return   28.1 | imag return 140149161984.00 | image 0.93 | 365 min
+ep 937 | env steps  958914 | train return   24.4 | imag return 142551023616.00 | image 1.27 | 365 min
+ep 938 | env steps  959916 | train return   24.9 | imag return 142724808704.00 | image 1.60 | 366 min
+ep 939 | env steps  960918 | train return   25.2 | imag return 146498781184.00 | image 1.46 | 366 min
+ep 940 | env steps  961920 | train return   24.0 | imag return 146890653696.00 | image 1.05 | 367 min | EVAL return   23.1
+ep 941 | env steps  962922 | train return   25.2 | imag return 147345965056.00 | image 0.91 | 367 min
+ep 942 | env steps  963924 | train return   24.3 | imag return 146731286528.00 | image 1.30 | 367 min
+ep 943 | env steps  964926 | train return   25.8 | imag return 142991097856.00 | image 1.25 | 368 min
+ep 944 | env steps  965928 | train return   24.0 | imag return 149043986432.00 | image 0.91 | 368 min
+ep 945 | env steps  966930 | train return   24.8 | imag return 144293396480.00 | image 1.53 | 368 min | EVAL return   23.2
+ep 946 | env steps  967932 | train return   24.6 | imag return 141218856960.00 | image 2.22 | 369 min
+ep 947 | env steps  968934 | train return   25.4 | imag return 142142308352.00 | image 1.30 | 369 min
+ep 948 | env steps  969936 | train return   25.0 | imag return 141627129856.00 | image 1.30 | 370 min
+ep 949 | env steps  970938 | train return   27.3 | imag return 136061534208.00 | image 1.68 | 370 min
+ep 950 | env steps  971940 | train return   24.1 | imag return 149607464960.00 | image 1.43 | 370 min | EVAL return   23.3
+ep 951 | env steps  972942 | train return   27.6 | imag return 145800347648.00 | image 1.05 | 371 min
+ep 952 | env steps  973944 | train return   24.3 | imag return 142350237696.00 | image 1.19 | 371 min
+ep 953 | env steps  974946 | train return   26.6 | imag return 148751417344.00 | image 1.35 | 372 min
+ep 954 | env steps  975948 | train return   24.5 | imag return 146301124608.00 | image 1.31 | 372 min
+ep 955 | env steps  976950 | train return   27.3 | imag return 144258334720.00 | image 1.14 | 372 min | EVAL return   22.3
+ep 956 | env steps  977952 | train return   24.8 | imag return 146844385280.00 | image 1.18 | 373 min
+ep 957 | env steps  978954 | train return   24.5 | imag return 150528098304.00 | image 1.02 | 373 min
+ep 958 | env steps  979956 | train return   26.6 | imag return 140861505536.00 | image 1.51 | 374 min
+ep 959 | env steps  980958 | train return   25.1 | imag return 146414223360.00 | image 1.55 | 374 min
+ep 960 | env steps  981960 | train return   24.5 | imag return 142789574656.00 | image 1.20 | 374 min | EVAL return   21.9
+ep 961 | env steps  982962 | train return   24.2 | imag return 144300408832.00 | image 1.39 | 375 min
+ep 962 | env steps  983964 | train return   27.5 | imag return 146705678336.00 | image 1.09 | 375 min
+ep 963 | env steps  984966 | train return   24.9 | imag return 143839182848.00 | image 0.99 | 376 min
+ep 964 | env steps  985968 | train return   25.4 | imag return 138780262400.00 | image 1.32 | 376 min
+ep 965 | env steps  986970 | train return   29.5 | imag return 149627535360.00 | image 1.06 | 376 min | EVAL return   24.6
+ep 966 | env steps  987972 | train return   24.7 | imag return 153433358336.00 | image 1.53 | 377 min
+ep 967 | env steps  988974 | train return   23.8 | imag return 145487249408.00 | image 1.27 | 377 min
+ep 968 | env steps  989976 | train return   26.7 | imag return 141843972096.00 | image 1.40 | 377 min
+ep 969 | env steps  990978 | train return   24.0 | imag return 135086465024.00 | image 1.25 | 378 min
+ep 970 | env steps  991980 | train return   24.7 | imag return 136820137984.00 | image 1.47 | 378 min | EVAL return   22.9
+ep 971 | env steps  992982 | train return   24.5 | imag return 146315345920.00 | image 1.02 | 379 min
+ep 972 | env steps  993984 | train return   31.5 | imag return 141238272000.00 | image 1.97 | 379 min
+ep 973 | env steps  994986 | train return   25.3 | imag return 147336151040.00 | image 1.09 | 379 min
+ep 974 | env steps  995988 | train return   24.1 | imag return 147412336640.00 | image 1.16 | 380 min
+ep 975 | env steps  996990 | train return   27.3 | imag return 152243093504.00 | image 1.13 | 380 min | EVAL return   28.1
+ep 976 | env steps  997992 | train return   24.5 | imag return 140221890560.00 | image 1.16 | 381 min
+ep 977 | env steps  998994 | train return   24.9 | imag return 145882202112.00 | image 1.33 | 381 min
+ep 978 | env steps  999996 | train return   24.5 | imag return 147569459200.00 | image 1.36 | 381 min
+ep 979 | env steps 1000998 | train return   27.5 | imag return 143166324736.00 | image 1.65 | 382 min
+ep 980 | env steps 1002000 | train return   24.6 | imag return 140518522880.00 | image 1.45 | 382 min | EVAL return   23.9
+ep 981 | env steps 1003002 | train return   24.5 | imag return 140340166656.00 | image 1.33 | 383 min
+ep 982 | env steps 1004004 | train return   24.9 | imag return 144113352704.00 | image 1.41 | 383 min
+ep 983 | env steps 1005006 | train return   24.7 | imag return 145683283968.00 | image 1.18 | 383 min
+ep 984 | env steps 1006008 | train return   29.0 | imag return 145511399424.00 | image 1.11 | 384 min
+ep 985 | env steps 1007010 | train return   25.1 | imag return 142581972992.00 | image 1.40 | 384 min | EVAL return   24.5
+ep 986 | env steps 1008012 | train return   28.3 | imag return 146897862656.00 | image 1.24 | 384 min
+ep 987 | env steps 1009014 | train return   25.5 | imag return 144902569984.00 | image 1.07 | 385 min
+ep 988 | env steps 1010016 | train return   26.2 | imag return 147054624768.00 | image 0.91 | 385 min
+ep 989 | env steps 1011018 | train return   27.1 | imag return 139654807552.00 | image 1.08 | 386 min
+ep 990 | env steps 1012020 | train return   25.2 | imag return 147997360128.00 | image 1.21 | 386 min | EVAL return   22.8
+ep 991 | env steps 1013022 | train return   27.6 | imag return 141527400448.00 | image 1.21 | 386 min
+ep 992 | env steps 1014024 | train return   24.7 | imag return 149407252480.00 | image 0.95 | 387 min
+ep 993 | env steps 1015026 | train return   24.6 | imag return 144996466688.00 | image 1.14 | 387 min
+ep 994 | env steps 1016028 | train return   25.2 | imag return 139626676224.00 | image 1.70 | 388 min
+ep 995 | env steps 1017030 | train return   25.9 | imag return 139527651328.00 | image 2.32 | 388 min | EVAL return   22.4
+ep 996 | env steps 1018032 | train return   27.1 | imag return 141743407104.00 | image 1.42 | 388 min
+ep 997 | env steps 1019034 | train return   24.1 | imag return 140718194688.00 | image 1.37 | 389 min
+ep 998 | env steps 1020036 | train return   24.8 | imag return 145860673536.00 | image 0.89 | 389 min
+ep 999 | env steps 1021038 | train return   24.6 | imag return 145797545984.00 | image 1.40 | 390 min
+ep 1000 | env steps 1022040 | train return   24.4 | imag return 149916794880.00 | image 1.28 | 390 min | EVAL return   24.0
+FINAL EVAL (seeds 1000-1009): 25.4 +- 3.0
+=== 2026-12-08 01:19:29 UTC  END walker_h5_s1 (exit 0), shutting down
